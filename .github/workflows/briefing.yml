@@ -1,0 +1,55 @@
+name: Claude 브리핑 알림
+
+# Claude가 매일 아침 docs/data/briefing.json을 푸시하면 실행돼요.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/data/briefing.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: radar-briefing
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: 패키지 설치
+        run: pip install PyYAML requests
+
+      - name: 형식 검사 + 텔레그램 전송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+        run: python -m radar notify-briefing
+
+      - name: 대시보드 파일 묶기
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  deploy:
+    needs: notify
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: 대시보드 배포
+        id: deploy
+        uses: actions/deploy-pages@v5

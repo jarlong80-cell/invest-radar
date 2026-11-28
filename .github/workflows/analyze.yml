@@ -1,0 +1,70 @@
+name: 투자 레이더 분석
+
+on:
+  schedule:
+    # UTC 기준이에요. 한국 시간 08:17 · 12:17 · 16:17 · 20:17 · 00:17 · 04:17에 실행돼요.
+    # (GitHub 사정에 따라 수 분~수십 분 늦게 시작될 수 있어요)
+    - cron: "17 3-23/4 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: radar-analyze
+  cancel-in-progress: false
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 패키지 설치
+        run: pip install -r requirements.txt
+
+      - name: 분석 실행 + 텔레그램 전송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+        run: python -m radar run
+
+      - name: 결과 저장(커밋)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "data: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            sleep 5
+          done
+          exit 1
+
+      - name: 대시보드 파일 묶기
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  deploy:
+    # GitHub Pages를 켜지 않았으면 이 단계만 실패하고, 분석·알림은 정상이에요.
+    needs: analyze
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: 대시보드 배포
+        id: deploy
+        uses: actions/deploy-pages@v5

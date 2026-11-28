@@ -1,0 +1,95 @@
+# ─────────────────────────────────────────────────────────────
+# 투자 레이더 설정
+#
+# 종목은 Yahoo Finance 티커로 추가해요. 예시:
+#   미국 주식  AAPL, MSFT, TSLA          한국 주식  000660.KS(SK하이닉스), 035420.KS(네이버)
+#   코스닥     247540.KQ(에코프로비엠)    ETF        SPY, QQQ, 069500.KS(KODEX 200)
+#   암호화폐   ETH-USD, SOL-USD           원자재     SI=F(은), CL=F(원유)
+#   환율       KRW=X(달러/원)
+#
+# kind: index | stock | etf | crypto | commodity | fx
+#   - crypto는 365일 거래 기준으로 변동성을 계산해요.
+#   - fx(환율)는 위험 프리미엄이 없어서 장기 확률은 계산하지 않아요(신호만).
+# id는 영문 소문자·숫자·하이픈만 써 주세요(대시보드 주소에 쓰여요).
+# ─────────────────────────────────────────────────────────────
+timezone: Asia/Seoul
+
+assets:
+  - id: gold
+    name: 금
+    ticker: GC=F
+    kind: commodity
+    currency: USD
+    # Yahoo의 금 선물 데이터는 2000년부터라 강세장만 담겨 있어요.
+    # 1971년 이후 월간 금 시세로 장기 통계를 보강해요(1980~2001년 약세장 포함).
+    extend_monthly:
+      url: https://raw.githubusercontent.com/datasets/gold-prices/main/data/monthly.csv
+      date_col: Date
+      price_col: Price
+      start: "1971-01-01"
+
+  - id: btc
+    name: 비트코인
+    ticker: BTC-USD
+    kind: crypto
+    currency: USD
+
+  - id: spx
+    name: S&P 500
+    ticker: ^GSPC
+    kind: index
+    currency: USD
+
+  - id: ndx
+    name: 나스닥 100
+    ticker: ^NDX
+    kind: index
+    currency: USD
+
+  - id: kospi
+    name: KOSPI
+    ticker: ^KS11
+    kind: index
+    currency: KRW
+
+  - id: nvda
+    name: 엔비디아
+    ticker: NVDA
+    kind: stock
+    currency: USD
+
+  - id: samsung
+    name: 삼성전자
+    ticker: 005930.KS
+    kind: stock
+    currency: KRW
+
+# 장기 확률을 계산할 보유 기간(년)
+horizons: [1, 5, 10]
+
+model:
+  simulations: 10000        # 몬테카를로 경로 수
+  block_months: 12          # 블록 부트스트랩 평균 블록 길이(개월): 하락장이 몇 달씩 이어지는 성질 보존
+  risk_free: 0.03           # 연 무위험수익률
+  prior_sharpe: 0.25        # 모든 자산 공통의 보수적 기준 샤프비율
+  prior_sharpe_sd: 0.15     # 기준값의 불확실성. 작을수록 과거 성과를 덜 믿어요
+  recent_vol_years: 5       # 최근 변동성 반영 기간(년)
+  recent_vol_weight: 0.5    # 변동성 = 전체 기간 × (1 − w) + 최근 × w (분산 기준)
+  min_history_years: 5      # 월간 데이터가 이보다 짧으면 장기 확률 생략
+  seed: null                # 결과를 재현하려면 정수를 넣어요
+
+signals:
+  overheat_pct: 90          # 200일선 이격도가 역사적 상위 10% + RSI 과매수 → 과열
+  extreme_pct: 97           # 상위 3%면 RSI와 무관하게 과열
+  oversold_pct: 5           # 하위 5% → 과매도
+  rsi_hot: 70
+  rsi_cold: 40
+  similar_band: 10          # 조건부 통계: 현재 이격도 백분위 ±10%p 구간을 '비슷한 국면'으로 봐요
+
+telegram:
+  enabled: true             # GitHub Secrets에 TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID 필요
+  mode: always              # always: 매번 요약 / changes: 신호가 바뀌거나 오류가 있을 때만
+  quiet_hours: [23, 7]      # 이 시간대(현지 시각)에는 무음으로 보내요. null이면 항상 소리
+  dashboard_url: ""         # 비워두면 GitHub Actions 변수 DASHBOARD_URL을 써요
+
+output_dir: docs
