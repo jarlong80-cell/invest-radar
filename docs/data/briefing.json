@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-30T08:42:00+09:00",
+  "headline": "미 증시 주간 5%대 반등 속 12월 연준 인상 경계, 엔비디아 청문 주간",
+  "bullets": [
+    "이번 데이터에서 신호가 바뀐 종목은 없어요. S&P 500·나스닥 100은 눌림목, 금·KOSPI·삼성전자는 과매도, 비트코인은 하락 추세, 엔비디아는 중립으로 분류돼요.",
+    "S&P 500은 지난주(11/23~27) 5.6% 올라 7,297.49로 마감했어요. 젠슨 황의 엔비디아 CEO 복귀와 반도체주 반등이 계기로 꼽히고, 연휴 거래량이 얇은 안도 랠리라는 평가도 나와요.",
+    "12월 8~9일 FOMC를 앞두고 예측시장(칼시)은 0.25%p 인상 가능성을 약 91%로 반영하고 있어요. 10월 PCE 물가는 전년비 3.8%(근원 3.3%)였고, 미 10년물 금리는 27일 4.94%로 마감했어요.",
+    "OPEC+는 29일 회의에서 2027년 생산정책에 합의하지 못하고 현행 목표를 2027년 1분기까지 유지하기로 했어요. 27일 WTI는 약 83달러, 브렌트는 약 91달러였어요.",
+    "원·달러 환율은 27일 1,337.9원(오후 3시30분 기준)으로 4.8원 내려 일주일 만에 1,340원을 밑돌았어요. 월말 수출업체 네고 물량과 증시 랠리가 배경으로 꼽혀요."
+  ],
+  "assets": {
+    "gold": {"comment": "27일 3,668.5달러로 하루 3.8% 반등했지만 200일선보다 17% 아래인 과매도 구간이에요. 달러 강세가 상단을 누르고 있다는 분석이 나와요.", "tone": "neutral"},
+    "btc": {"comment": "현물 ETF에서 8거래일 연속 순유출(11월 약 58억 달러)이 이어지며 6만 달러 안팎에서 맴돌고 있어요. 200일선도 하락 중인 하락 추세로 분류돼요.", "tone": "negative"},
+    "spx": {"comment": "주간 5.6% 반등에도 50일선 아래(RSI 45)인 눌림목 구간이에요. 금요일 고용지표와 다음 주 FOMC 경계가 변수예요.", "tone": "neutral"},
+    "ndx": {"comment": "27일 하루 2.6% 오르며 반도체주 반등을 반영했어요. 1개월로는 −10.4%로 여전히 눌림목 구간이에요.", "tone": "positive"},
+    "kospi": {"comment": "27일 외국인이 1.13조원을 순매수하며 4.34% 오른 4,915.68로 마감했어요. 증시안정펀드 확대 기대도 거론되지만 200일선보다 25% 아래인 과매도 구간이에요.", "tone": "positive"},
+    "nvda": {"comment": "황 CEO 복귀 뒤 1주 +19.9% 반등했지만 S&P가 AA 신용등급을 검토 중이에요. 이번 주 하원 비공개 면담과 상원 청문 요청, 워싱턴 GTC가 이어져요.", "tone": "neutral"},
+    "samsung": {"comment": "27일 외국인 순매수 1위(4,424억원)로 4.55% 오른 179,100원에 마감했어요. 1개월 −26%로 과매도 구간이에요.", "tone": "positive"}
+  },
+  "watch": [
+    "12/1(화) 미 ISM 제조업·JOLTS, 12/3(목) ISM 서비스업",
+    "12/4(금) 미 11월 고용보고서(비농업 예상 9만명 안팎, 실업률 4.1%)",
+    "12/1~3 젠슨 황 하원 면담·엔비디아 법무책임자 증언, 상원 청문 요청(12/3)",
+    "12/8~9 FOMC(9일 결정·경제전망 발표), 연준 위원 발언 금지 기간 진행 중"
+  ],
+  "sources": [
+    {"title": "Jobs report and Nvidia's week in Washington test the S&P 500's 5.6% rebound - Market Sunrise", "url": "https://marketsunrise.com/editions/2026-11-29/"},
+    {"title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound - FXEmpire", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"},
+    {"title": "December 2026 FOMC Preview: Waller, Hike Odds and Bitcoin - KCEX", "url": "https://blog.kcex.com/markets/december-2026-fomc-preview-waller-discount-rate-bitcoin/"},
+    {"title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Business Recorder(Reuters)", "url": "https://www.brecorder.com/news/40451258/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge"},
+    {"title": "원·달러 환율, 4.8원 내린 1337.9원(오후 3시30분) - 아시아경제", "url": "https://view.asiae.co.kr/article/2026112715394199343"},
+    {"title": "[환율마감] 원·달러 일주일만 1340원 하회, 월말 네고+증시 랠리 - 네이트 뉴스", "url": "https://m.news.nate.com/view/20261127n21838"},
+    {"title": "The Sunday Gold Plot Twist (November 29, 2026) - FlickOnClick", "url": "https://www.flickonclick.com/the-sunday-gold-plot-twist-november-29-2026-markets-hold-steady-after-a-wild-crash-week-are-prices-preparing-to-start-rising-again-tomorrow/"},
+    {"title": "Bitcoin price falls below $59K as WLFI crashes 65% - crypto.news", "url": "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway/"},
+    {"title": "코스피 4.34% 상승 4,915.68 마감, 삼성전자 4.55%·SK하이닉스 5.41% 상승 - Daily Silicon", "url": "https://www.vlsi.kr/ko/daily-silicon-2026-11-28-ko/"},
+    {"title": "Nvidia shares edge higher but lag S&P 500 as credit review clouds outlook - JournalArta", "url": "https://journalarta.com/en/2026/11/28/nvidia-shares-edge-higher-but-lag-sp-500-as-credit-review-clouds-outlook/"},
+    {"title": "Nvidia Shares Fall 26% in November as Valuation Faces Reassessment - TokenPost", "url": "https://www.tokenpost.com/news/investing/64298"}
+  ]
+}
