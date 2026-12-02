@@ -1,41 +1,39 @@
 {
-  "generated_at": "2026-12-02T08:40:00+09:00",
-  "headline": "미 기술주·반도체 반등, 10년물 장중 5% 돌파…연준 인상 베팅 유지",
+  "generated_at": "2026-12-03T08:45:00+09:00",
+  "headline": "다우 7연승 속 엔비디아·반도체 약세, 10년물 5.08%…FOMC 인상 베팅 유지",
   "bullets": [
     "이번 데이터에서 신호가 바뀐 종목(changes)은 없어요. S&P 500·나스닥 100·KOSPI는 눌림목, 금·삼성전자는 과매도, 비트코인은 하락 추세, 엔비디아는 중립으로 분류돼요.",
-    "1일 미 증시는 AI 인프라·반도체주가 이끌며 S&P 500 +0.81%(7,404.20), 나스닥 100 +1.69%로 12월을 시작했어요. 엔비디아는 젠슨 황 CEO의 하원 비공개 면담 뒤 2.70% 올랐어요.",
-    "11월 ISM 제조업지수 55.4, 10월 JOLTS 구인 약 774만 건(예상 745만 건)으로 지표가 강하게 나오자 미 10년물 금리가 장중 5%를 넘어섰어요. 시장은 12월 8~9일 FOMC의 0.25%p 인상을 반영하고 있어요.",
-    "1일 코스피는 외국인 순매수 속 1.21% 오른 5,284.58로 4거래일 연속 상승했고, 11월 수출이 1,216억 달러로 사상 최대를 기록했어요. 레이더의 KOSPI·삼성전자 수치는 30일 종가 기준이라 1일 움직임은 아직 반영되지 않았어요.",
-    "WTI는 호르무즈 해협 선박 공격 보도로 1일 4%대 반등해 85~86달러대에서 거래됐어요. 원·달러 환율은 1일 오후 3시30분 1,326.1원으로 1.3원 올랐어요."
+    "2일 미 증시는 기술주에서 헬스케어·방어주로 순환매가 나타나며 엇갈렸어요. 다우는 7거래일 연속 올랐지만 S&P 500은 −0.04%(7,401.26), 나스닥 100은 −0.57%였고 엔비디아는 3.16% 내렸어요.",
+    "11월 ADP 민간고용은 7.6만 명으로 예상(8만 명)을 소폭 밑돌았고, 미 10년물 금리는 5.078%로 5%대를 유지했어요. 시장은 12월 9일 FOMC의 0.25%p 인상에 베팅하고 있어요.",
+    "2일 코스피는 외국인 순매수 속 1.22% 오른 5,348.86으로 5거래일 연속 상승했어요. 원·달러 환율은 1,326.2원으로 0.1원 올랐고, 원·엔 환율은 2007년 12월 이후 최저 수준까지 내려갔어요. 레이더의 KOSPI·삼성전자 수치는 1일 종가 기준이에요.",
+    "호르무즈 해협에서 유조선이 기뢰에 부딪혀 불이 났다는 보도에 유가가 이틀째 올라, 2일 브렌트유는 95달러대, WTI는 87달러 안팎에서 거래됐어요."
   ],
   "assets": {
-    "gold": {"comment": "1일 현물은 3,640달러대에서 소폭 등락했고, 세계금협회는 달러가 금리차 대비 과도하게 올라 있다고 짚었어요. 레이더 수치는 −0.79%로, 200일선보다 17% 아래인 과매도 구간이에요.", "tone": "neutral"},
-    "btc": {"comment": "11월 23% 하락 뒤 1일 6만 달러를 회복했지만 현물 ETF는 30일까지 9거래일 연속 순유출(11월 62억 달러)이에요. 200일선도 하락 중인 하락 추세로 분류돼요.", "tone": "negative"},
-    "spx": {"comment": "AI·반도체 반등으로 1일 0.81% 올랐어요. 1개월 −2.3%로 50일선 아래(RSI 49)인 눌림목 구간이고, 금리 5% 재돌파와 4일 고용보고서가 변수예요.", "tone": "neutral"},
-    "ndx": {"comment": "AI 인프라 종목 강세로 1일 1.69%, 1주 +5.0% 올랐어요. 장기 상승 흐름 속 조정인 눌림목 구간으로 분류돼요.", "tone": "positive"},
-    "kospi": {"comment": "1일 1.21% 오른 5,284.58로 마감했어요(레이더 수치는 30일 5,221.17 기준). 반도체 수출 호조와 외국인 매수가 이어졌고, 눌림목 구간으로 분류돼요.", "tone": "positive"},
-    "nvda": {"comment": "1일 하원 비공개 면담 뒤 2.70% 올랐어요. 3일(목) 상원 은행위 수출통제 공개 청문회에 황 CEO가 단독 증인으로 나서요. 200일선 근처의 중립 신호예요.", "tone": "neutral"},
-    "samsung": {"comment": "1일 0.78% 오른 193,200원에 마감했어요(레이더 수치는 30일 191,700원 기준). 11월 반도체 수출이 두 배 이상 늘었고, 200일선보다 20% 아래인 과매도 구간이에요.", "tone": "positive"}
+    "gold": {"comment": "ADP 고용이 예상을 밑돈 가운데 2일 현물이 1.6%대 올라 3,660달러대를 기록했어요(레이더 +1.62%). 달러 강세와 금리 인상 전망은 부담이고, 200일선보다 16% 아래인 과매도 구간이에요.", "tone": "positive"},
+    "btc": {"comment": "6만 달러 회복에 실패하고 5만9천 달러대에 머물렀어요. 현물 ETF는 1일까지 10거래일 연속 순유출(약 41.8억 달러)이고, 200일선도 하락 중인 하락 추세로 분류돼요.", "tone": "negative"},
+    "spx": {"comment": "기술주 약세와 방어주 강세가 맞서며 0.04% 내린 7,401.26에 마감했어요. 50일선 아래(RSI 49)의 눌림목 구간이고, 4일 고용보고서와 9일 FOMC가 변수예요.", "tone": "neutral"},
+    "ndx": {"comment": "엔비디아와 반도체주 약세로 0.57% 내려 3일 연속 상승이 멈췄어요. 1주 기준으로는 +5.1%이며, 장기 상승 흐름 속 조정인 눌림목 구간으로 분류돼요.", "tone": "negative"},
+    "kospi": {"comment": "2일 외국인 매수에 1.22% 오른 5,348.86으로 14거래일 만에 5,300선을 회복했어요(레이더 수치는 1일 5,284.58 기준). 눌림목 구간으로 분류돼요.", "tone": "positive"},
+    "nvda": {"comment": "1일 황 CEO의 하원 비공개 면담, 2일 법무총괄의 하원 비공개 출석이 이어진 가운데 3.16% 내렸어요. 3일(목) 상원 은행위 공개 청문회가 예정돼 있고, 신호는 중립이에요.", "tone": "negative"},
+    "samsung": {"comment": "2일 장중 12거래일 만에 20만 원대에 올랐다가 1.19% 오른 195,500원에 마감했어요(레이더 수치는 1일 193,200원 기준). 200일선보다 19% 아래인 과매도 구간이에요.", "tone": "positive"}
   },
   "watch": [
-    "12/3(목) 젠슨 황 상원 은행위 수출통제 공개 청문회(미 동부 오전 10시)",
-    "12/4(금) 미 11월 고용보고서",
-    "12/9(수) FOMC 결정 — 0.25%p 인상 반영, 10년물 5% 안착 여부",
-    "호르무즈 해협 긴장에 따른 유가 변동, 비트코인 현물 ETF 유출 지속 여부"
+    "12/3(목) 젠슨 황 엔비디아 CEO 상원 은행위 수출통제 공개 청문회",
+    "12/4(금) 미 11월 고용보고서 — 예상 상회 시 금리 부담 확대 여부",
+    "12/9(수) FOMC 결정 — 0.25%p 인상 베팅, 10년물 5% 유지 여부",
+    "호르무즈 해협 유조선 피격에 따른 유가 변동, 비트코인 현물 ETF 유출 지속 여부"
   ],
   "sources": [
-    {"title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"},
-    {"title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount - Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains"},
-    {"title": "Treasury Yields Climb on Strong US Job Openings - Wisevoter", "url": "https://wisevoter.com/world/2026/12/01/treasury-yields-rise-strong-us-job-openings"},
-    {"title": "Oil Prices Rise After Steep November Losses - Wisevoter", "url": "https://wisevoter.com/world/2026/12/01/oil-prices-rebound-after-november-decline"},
-    {"title": "코스피 5284.58 마감…4거래일 연속 상승 - 머니투데이", "url": "https://www.mt.co.kr/stock/2026/12/01/2026120115180487777"},
-    {"title": "원·달러 환율, 소폭 반등해 1326.1원 마감...엔화 또 19년만 '최저치' - 베타뉴스", "url": "https://www.betanews.net/article/view/beta202612010184"},
-    {"title": "코스피 1.21% 상승 5,284…SK하이닉스 4.0%·삼성전기 4.7% 상승 - CBC뉴스", "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632377"},
-    {"title": "Gold Firms To $3,647 As World Gold Council Flags A Stretched Dollar - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/"},
-    {"title": "Bitcoin reclaims $60,000 after $6.2B in ETF outflows - crypto.news", "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/"},
-    {"title": "Bitcoin Reclaims $60,000 as Spot ETFs Record Ninth Outflow Day - TokenPost", "url": "https://www.tokenpost.com/news/investing/66296"},
-    {"title": "Jensen Huang Just Met With Lawmakers Behind Closed Doors - The Motley Fool", "url": "https://www.fool.com/investing/2026/12/01/jensen-huang-just-met-with-lawmakers-behind-closed-doors-should-you-buy-nvidia-stock-before-dec-3/"},
-    {"title": "Nvidia's Jensen Huang to appear before US Congress: What to expect - Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect"},
-    {"title": "The Bond Market Pulled Fed Hikes Forward Over Thanksgiving - FinancialMarkets", "url": "https://www.financialmarkets.com/article/the-bond-market-pulled-fed-hikes-forward-over-thanksgiving-fridays-jobs-report-i"}
+    {"title": "Wall Street Split as Dow Extends Winning Streak to Seven Days While Nasdaq Falls on Chip Sell-Off - N Global News", "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"},
+    {"title": "Much of Wall Street rises, but Nvidia's drop helps keep the U.S. stock market mixed - BNN Bloomberg(AP)", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"},
+    {"title": "Treasury Yields Rise as Equities Pare Losses - Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls"},
+    {"title": "Silver Jumps 3.1% While Gold Climbs To $3,667 Ahead Of Next Week's Fed Decision - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"},
+    {"title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/"},
+    {"title": "Bitcoin Nears $60,000 as ETF Outflows Reach $314.4 Million - TokenPost", "url": "https://www.tokenpost.com/news/investing/67028"},
+    {"title": "Oil prices extend gains on shipping attacks in Strait of Hormuz - Reuters(Investing.com)", "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"},
+    {"title": "코스피, 1%대 상승해 5300선 마감…외국인 5일째 사들였다 - 한국경제", "url": "https://www.hankyung.com/article/2026120249946"},
+    {"title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수' - 머니투데이", "url": "https://www.mt.co.kr/stock/2026/12/02/2026120216044027735"},
+    {"title": "[마감분석] 삼성전자, 1.19% 상승한 195,500원에 거래 마감 - 재경일보", "url": "https://news.jkn.co.kr/post/1140216"},
+    {"title": "원·달러 환율 1326.2원 보합 마감…엔화 약세에 원·엔 환율 19년 만에 최저 - 베타뉴스", "url": "https://www.betanews.net/article/view/beta202612020109"}
   ]
 }
