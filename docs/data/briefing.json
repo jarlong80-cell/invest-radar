@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-03T08:45:00+09:00",
-  "headline": "다우 7연승 속 엔비디아·반도체 약세, 10년물 5.08%…FOMC 인상 베팅 유지",
+  "generated_at": "2026-12-04T08:45:00+09:00",
+  "headline": "비트코인 하루 −11% 급락, 코스피 3%대 반등…오늘 밤 美 고용보고서",
   "bullets": [
     "이번 데이터에서 신호가 바뀐 종목(changes)은 없어요. S&P 500·나스닥 100·KOSPI는 눌림목, 금·삼성전자는 과매도, 비트코인은 하락 추세, 엔비디아는 중립으로 분류돼요.",
-    "2일 미 증시는 기술주에서 헬스케어·방어주로 순환매가 나타나며 엇갈렸어요. 다우는 7거래일 연속 올랐지만 S&P 500은 −0.04%(7,401.26), 나스닥 100은 −0.57%였고 엔비디아는 3.16% 내렸어요.",
-    "11월 ADP 민간고용은 7.6만 명으로 예상(8만 명)을 소폭 밑돌았고, 미 10년물 금리는 5.078%로 5%대를 유지했어요. 시장은 12월 9일 FOMC의 0.25%p 인상에 베팅하고 있어요.",
-    "2일 코스피는 외국인 순매수 속 1.22% 오른 5,348.86으로 5거래일 연속 상승했어요. 원·달러 환율은 1,326.2원으로 0.1원 올랐고, 원·엔 환율은 2007년 12월 이후 최저 수준까지 내려갔어요. 레이더의 KOSPI·삼성전자 수치는 1일 종가 기준이에요.",
-    "호르무즈 해협에서 유조선이 기뢰에 부딪혀 불이 났다는 보도에 유가가 이틀째 올라, 2일 브렌트유는 95달러대, WTI는 87달러 안팎에서 거래됐어요."
+    "비트코인은 3일 장중 50,713달러까지 밀려 2024년 8월 이후 최저를 기록한 뒤 일부 반등했어요(레이더 52,221달러, 1일 −11.3%). 미 국가안보국(NSA)이 AI가 암호 체계의 약점을 찾을 수 있다며 양자내성암호 전환을 촉구한 뒤 보안 우려와 대규모 청산이 겹쳤어요.",
+    "3일 미 증시는 엇갈렸어요. 다우는 −0.20%로 7거래일 연속 상승을 멈췄고, S&P 500은 +0.06%(7,405.98), 나스닥은 +0.3%였어요. 엔비디아는 젠슨 황 CEO의 상원 청문회 날 0.76% 내렸어요.",
+    "3일 코스피는 외국인·기관 동반 매수에 3.17% 오른 5,518.27로 6거래일 연속 상승했고, 삼성전자는 2.81% 오른 201,000원으로 20만 원대를 회복했어요. 원·달러 환율은 1,321.3원으로 4.9원 내렸어요. 레이더의 KOSPI·삼성전자 수치는 2일 종가 기준이에요.",
+    "금은 2주 만의 최고치인 3,750달러대로 올랐고(레이더 +2.3%), 유가는 미 원유 재고가 4주 연속 늘었다는 소식에 2%대 내려 브렌트유가 94달러 아래로 밀렸어요. 시장은 8~9일 FOMC에서 0.25%p 인상 가능성을 90% 안팎으로 반영하고 있어요."
   ],
   "assets": {
-    "gold": {"comment": "ADP 고용이 예상을 밑돈 가운데 2일 현물이 1.6%대 올라 3,660달러대를 기록했어요(레이더 +1.62%). 달러 강세와 금리 인상 전망은 부담이고, 200일선보다 16% 아래인 과매도 구간이에요.", "tone": "positive"},
-    "btc": {"comment": "6만 달러 회복에 실패하고 5만9천 달러대에 머물렀어요. 현물 ETF는 1일까지 10거래일 연속 순유출(약 41.8억 달러)이고, 200일선도 하락 중인 하락 추세로 분류돼요.", "tone": "negative"},
-    "spx": {"comment": "기술주 약세와 방어주 강세가 맞서며 0.04% 내린 7,401.26에 마감했어요. 50일선 아래(RSI 49)의 눌림목 구간이고, 4일 고용보고서와 9일 FOMC가 변수예요.", "tone": "neutral"},
-    "ndx": {"comment": "엔비디아와 반도체주 약세로 0.57% 내려 3일 연속 상승이 멈췄어요. 1주 기준으로는 +5.1%이며, 장기 상승 흐름 속 조정인 눌림목 구간으로 분류돼요.", "tone": "negative"},
-    "kospi": {"comment": "2일 외국인 매수에 1.22% 오른 5,348.86으로 14거래일 만에 5,300선을 회복했어요(레이더 수치는 1일 5,284.58 기준). 눌림목 구간으로 분류돼요.", "tone": "positive"},
-    "nvda": {"comment": "1일 황 CEO의 하원 비공개 면담, 2일 법무총괄의 하원 비공개 출석이 이어진 가운데 3.16% 내렸어요. 3일(목) 상원 은행위 공개 청문회가 예정돼 있고, 신호는 중립이에요.", "tone": "negative"},
-    "samsung": {"comment": "2일 장중 12거래일 만에 20만 원대에 올랐다가 1.19% 오른 195,500원에 마감했어요(레이더 수치는 1일 193,200원 기준). 200일선보다 19% 아래인 과매도 구간이에요.", "tone": "positive"}
+    "gold": {"comment": "고용보고서를 앞두고 3일 3,750달러를 넘겨 2주 만의 최고치를 기록했어요(레이더 3,765.80달러, +2.3%). 200일선보다 14% 아래인 과매도 구간이에요.", "tone": "positive"},
+    "btc": {"comment": "NSA의 암호 보안 경고 이후 매도와 청산이 겹치며 장중 50,713달러까지 떨어졌어요(레이더 52,221달러, 1일 −11.3%). 200일선 아래 27%, 200일선도 하락 중인 하락 추세로 분류돼요.", "tone": "negative"},
+    "spx": {"comment": "황 CEO 청문회와 비트코인 급락 속에서도 0.06% 올라 7,405.98에 마감했어요. 50일선 아래(RSI 49)의 눌림목 구간이고, 4일 고용보고서와 FOMC가 변수예요.", "tone": "neutral"},
+    "ndx": {"comment": "3일 나스닥은 0.3% 올라 전날 하락을 일부 만회했어요(레이더 +0.9%). 장기 상승 흐름 속 조정인 눌림목 구간으로 분류돼요.", "tone": "neutral"},
+    "kospi": {"comment": "3일 외국인·기관 동반 매수로 3.17% 오른 5,518.27에 마감해 5,500선을 회복했어요(레이더 수치는 2일 5,348.86 기준). 눌림목 구간으로 분류돼요.", "tone": "positive"},
+    "nvda": {"comment": "황 CEO는 상원 은행위 청문회에서 자사 칩이 든 컴퓨터가 밀반출되고 있다고 인정하고 차단을 약속했으며, 주가는 0.76% 내린 150.57달러에 마감했어요. 신호는 중립이에요.", "tone": "negative"},
+    "samsung": {"comment": "3일 2.81% 오른 201,000원에 마감해 20만 원대를 회복했어요(레이더 수치는 2일 195,500원 기준). 200일선보다 18% 아래인 과매도 구간이에요.", "tone": "positive"}
   },
   "watch": [
-    "12/3(목) 젠슨 황 엔비디아 CEO 상원 은행위 수출통제 공개 청문회",
-    "12/4(금) 미 11월 고용보고서 — 예상 상회 시 금리 부담 확대 여부",
-    "12/9(수) FOMC 결정 — 0.25%p 인상 베팅, 10년물 5% 유지 여부",
-    "호르무즈 해협 유조선 피격에 따른 유가 변동, 비트코인 현물 ETF 유출 지속 여부"
+    "12/4(금) 미 11월 고용보고서 — 비농업 고용 예상치 9만 명 안팎",
+    "12/8~9 FOMC — 0.25%p 인상 반영 확률 90% 안팎, 미 10년물 5%대 유지 여부",
+    "비트코인 5만 달러선 지지 여부와 AI·양자 암호 보안 논란의 추가 전개",
+    "호르무즈 해협 선박 공격과 미 원유 재고 증가가 맞선 유가 흐름"
   ],
   "sources": [
-    {"title": "Wall Street Split as Dow Extends Winning Streak to Seven Days While Nasdaq Falls on Chip Sell-Off - N Global News", "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"},
-    {"title": "Much of Wall Street rises, but Nvidia's drop helps keep the U.S. stock market mixed - BNN Bloomberg(AP)", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"},
-    {"title": "Treasury Yields Rise as Equities Pare Losses - Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls"},
-    {"title": "Silver Jumps 3.1% While Gold Climbs To $3,667 Ahead Of Next Week's Fed Decision - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"},
-    {"title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/"},
-    {"title": "Bitcoin Nears $60,000 as ETF Outflows Reach $314.4 Million - TokenPost", "url": "https://www.tokenpost.com/news/investing/67028"},
-    {"title": "Oil prices extend gains on shipping attacks in Strait of Hormuz - Reuters(Investing.com)", "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"},
-    {"title": "코스피, 1%대 상승해 5300선 마감…외국인 5일째 사들였다 - 한국경제", "url": "https://www.hankyung.com/article/2026120249946"},
-    {"title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수' - 머니투데이", "url": "https://www.mt.co.kr/stock/2026/12/02/2026120216044027735"},
-    {"title": "[마감분석] 삼성전자, 1.19% 상승한 195,500원에 거래 마감 - 재경일보", "url": "https://news.jkn.co.kr/post/1140216"},
-    {"title": "원·달러 환율 1326.2원 보합 마감…엔화 약세에 원·엔 환율 19년 만에 최저 - 베타뉴스", "url": "https://www.betanews.net/article/view/beta202612020109"}
+    {"title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"},
+    {"title": "Dow 7-Day Rally Ends as Nvidia Falls After CEO's Testimony - MarketScreener(MT Newswires)", "url": "https://www.marketscreener.com/news/dow-7-day-rally-ends-as-nvidia-falls-after-ceo-s-testimony-ce7851ddd18df126"},
+    {"title": "Bitcoin Bounces to $55K After Hitting 28-Month Low of $50,713 - FinScans", "url": "https://finscans.com/news/2026/12/03/bitcoin-bounces-to-55k-after-hitting-28-month-low-of-50713"},
+    {"title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - crypto.news", "url": "https://crypto.news/crypto-market-crash-bitcoin-ai-quantum-security-fears/"},
+    {"title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls - Senate Banking Committee", "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"},
+    {"title": "코스피, 기관‧외국인 쌍끌이 매수에 3%대 상승…5510선 마감 - 아시아경제", "url": "https://view.asiae.co.kr/article/2026120316074641276"},
+    {"title": "[마감 시황] 코스피, 외국인·기관 동반 매수에 6거래일 연속 상승…5,500선 안착 및 ‘20만 전자’ 탈환 - Businesskorea", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282853"},
+    {"title": "Gold Hits Two-Week High at $3,754; Silver Leads Rally - GazeWire", "url": "https://gazewire.com/economy/precious-metals/gold-surges-2-to-two-week-high-as-precious-metals-rally"},
+    {"title": "Gold surges above $3,750, silver rallies - Kitco", "url": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am"},
+    {"title": "Oil Prices Slip Over 2% as U.S. Crude Inventories Rise for Fourth Week - FinScans", "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-over-2-as-us-crude-inventories-rise-for"},
+    {"title": "Oil price today: Brent slips below $94 as traders shrug off Hormuz risks - Invezz", "url": "https://invezz.com/ng/news/2026/12/03/oil-price-today-brent-slips-below-dollar94-as-traders-shrug-off-hormuz-risks/"}
   ]
 }
