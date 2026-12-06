@@ -1,39 +1,58 @@
 {
-  "generated_at": "2026-12-05T08:42:00+09:00",
-  "headline": "美 11월 고용 −6천 명 쇼크에 AI주 급락…비트코인 5만 달러 붕괴",
+  "generated_at": "2026-12-07T08:40:00+09:00",
+  "headline": "FOMC 앞두고 비트코인 4만 달러대 급락 후 반등…삼성전자 과매도 전환",
   "bullets": [
-    "이번 데이터에서 신호가 바뀐 종목(changes)은 없어요. S&P 500·나스닥 100·KOSPI·삼성전자는 눌림목, 금은 과매도, 비트코인은 하락 추세, 엔비디아는 중립으로 분류돼요.",
-    "미국 11월 비농업 고용은 6,000명 줄어 예상(8만 명 안팎 증가)을 크게 밑돌았고, 실업률은 4.0%였어요. 시장은 9일 FOMC 결정에서 0.25%p 인상 가능성을 여전히 높게 반영하고 있어요. 브렌트유는 4일 오전 배럴당 93.38달러로 전날보다 약 3% 낮았어요.",
-    "4일 미 증시는 AI주 중심으로 밀렸어요(레이더 S&P 500 −1.6%, 나스닥 100 −2.6%). 엔비디아가 분기 보고서(10-Q) 제출 기한을 놓칠 수 있다는 보도와 오픈AI 매출이 내부 목표에 못 미쳤다는 보도가 겹쳐 엔비디아(레이더 −8.1%)·AMD·브로드컴이 크게 내렸어요.",
-    "비트코인은 2024년 8월 이후 처음으로 5만 달러 아래로 내려갔어요(레이더 48,174달러, 1일 −8.7%, 1주 −19.5%). NSA의 양자·AI 암호 보안 경고 이후 현물 ETF 자금 유출과 대규모 청산이 이어졌어요.",
-    "4일 코스피는 5.01% 급락한 5,241.55로 마감했고 삼성전자는 6.07% 내린 188,800원이었어요. 외국인이 9,579억 원 순매도했고, 원·달러 환율은 1,322.7원으로 1.4원 올랐어요. 레이더의 KOSPI·삼성전자 수치는 아직 3일 종가 기준이에요."
+    "지난 브리핑 이후 신호가 바뀐 종목이 둘이에요. 비트코인은 하락 추세에서 과매도로(200일선보다 −34%), 삼성전자는 눌림목에서 과매도로(200일선보다 −21%) 바뀌었어요. 금도 과매도, S&P 500·나스닥 100·KOSPI는 눌림목, 엔비디아는 중립이에요.",
+    "비트코인은 6일(토) 4만 880달러 안팎까지 밀려 2024년 1월 이후 최저를 기록한 뒤, 앤트로픽·오픈AI가 최근 알려진 암호 취약점이 '당장의 위협은 아니다'라고 밝히면서 반등했어요(레이더 46,759.56달러, 1일 +8.7%, 1주 −22.0%).",
+    "9일(수) FOMC에서는 기준금리 0.25%p 인상(4.00~4.25%)이 선물시장에서 90% 안팎 확률로 반영돼 있어요. 미 10년물 국채금리는 4일 5% 안팎이었고, 브렌트유는 4일 배럴당 약 90.6달러로 하루 2% 넘게 내렸지만 주간으로는 약 3% 올랐어요.",
+    "엔비디아는 4일 분기보고서(10-Q) 지연 신고와 내부통제 중대 결함을 공시했어요. 회사는 9일까지 제출하겠다고 밝혔고, 주가는 4일 7.81% 내린 138.81달러로 마감했어요.",
+    "4일 코스피는 5.01% 내린 5,241.55, 원·달러 환율은 1,322.7원(오후 3시30분 기준)이었어요. 7일 아침 프리마켓에서는 삼성전자가 1.22% 오른 191,100원에 거래됐어요."
   ],
   "assets": {
-    "gold": {"comment": "4일 장 초반 달러 강세에 3,670달러 선까지 밀렸다가 고용 부진 이후 반등했어요(레이더 3,811.20달러, 1일 +1.1%). 200일선보다 13% 아래인 과매도 구간이에요.", "tone": "neutral"},
-    "btc": {"comment": "2024년 8월 이후 처음 5만 달러를 내줬어요(레이더 48,174달러, 1일 −8.7%). 양자·AI 보안 우려와 ETF 자금 유출이 이어지며 200일선 아래 32%의 하락 추세로 분류돼요.", "tone": "negative"},
-    "spx": {"comment": "고용 감소와 AI주 매도로 내렸어요(레이더 7,289.43, 1일 −1.6%). 50일선 아래(RSI 44)의 눌림목 구간이고, 9일 FOMC가 다음 변수예요.", "tone": "negative"},
-    "ndx": {"comment": "엔비디아·AMD·브로드컴 등 반도체가 7~9% 밀리며 하락폭이 컸어요(레이더 26,901.86, 1일 −2.6%). 장기 상승 흐름 속 조정인 눌림목 구간으로 분류돼요.", "tone": "negative"},
-    "kospi": {"comment": "4일 외국인 순매도와 매도 사이드카 속에 5.01% 내린 5,241.55로 마감했어요(레이더 수치는 3일 5,518.27 기준). 눌림목 구간으로 분류돼요.", "tone": "negative"},
-    "nvda": {"comment": "10-Q 제출 지연 가능성 보도와 전날 상원 청문회 여파로 급락했어요(레이더 138.32달러, 1일 −8.1%, 1개월 −30.8%). 신호는 중립이에요.", "tone": "negative"},
-    "samsung": {"comment": "4일 반도체 대형주 매도로 6.07% 내린 188,800원에 마감해 20만 원선을 다시 내줬어요(레이더 수치는 3일 201,000원 기준). 눌림목 구간으로 분류돼요.", "tone": "negative"}
+    "gold": {
+      "comment": "1주 +3.9%로 반등했지만 1개월로는 −7.1%예요(레이더 3,783.30달러). 200일선보다 14% 아래인 과매도 구간이고, 9일 FOMC 금리 인상 여부가 다음 변수예요.",
+      "tone": "neutral"
+    },
+    "btc": {
+      "comment": "주말 4만 880달러 안팎까지 밀렸다가 AI 기업들의 암호 보안 해명에 반등했어요(레이더 46,759.56달러, 1일 +8.7%). 4일 현물 ETF에서 5억 3,570만 달러가 빠져나갔고, 신호는 과매도로 바뀌었어요.",
+      "tone": "neutral"
+    },
+    "spx": {
+      "comment": "4일 고용 감소와 AI주 매도에 1.47% 내린 7,297.07로 마감했어요. 50일선 아래(RSI 45)의 눌림목 구간이고, 이번 주 FOMC·CPI가 주요 변수예요.",
+      "tone": "negative"
+    },
+    "ndx": {
+      "comment": "엔비디아·브로드컴 등 반도체 급락으로 4일 2.59% 내렸어요(레이더 26,895.39). 장기 상승 흐름 속 조정인 눌림목 구간이고, 9일 브로드컴 실적이 대기 중이에요.",
+      "tone": "negative"
+    },
+    "kospi": {
+      "comment": "4일 외국인이 9,578억 원 순매도하며 5.01% 내린 5,241.55로 마감했어요. 야간선물은 1.60% 반등했고, 눌림목 구간으로 분류돼요.",
+      "tone": "negative"
+    },
+    "nvda": {
+      "comment": "10-Q 지연과 내부통제 중대 결함 공시로 4일 7.81% 내린 138.81달러(1개월 −30.5%)로 마감했어요. 미 법무장관이 엔비디아·젠슨 황의 범죄 증거는 없다고 말했다는 보도가 나왔고, 신호는 중립이에요.",
+      "tone": "negative"
+    },
+    "samsung": {
+      "comment": "4일 6.07% 내린 188,800원으로 신호가 과매도로 바뀌었어요(200일선보다 −21%). 7일 프리마켓에서는 1.22% 오른 191,100원에 거래됐어요.",
+      "tone": "neutral"
+    }
   },
   "watch": [
-    "12/9(수) FOMC 결정 — 0.25%p 인상 반영 확률이 높은 가운데 고용 감소가 판단에 미칠 영향",
+    "12/9(수) FOMC 결정과 워시 의장 기자회견 — 0.25%p 인상 반영 확률 90% 안팎, 점도표 공개",
     "12/10(목) 미 11월 소비자물가(CPI)와 미 10년물 5% 안팎 유지 여부",
-    "엔비디아 10-Q 제출 일정과 오픈AI 매출 보도가 AI·반도체주에 주는 영향",
-    "비트코인 5만 달러 회복 여부와 현물 ETF 자금 흐름"
+    "12/9 엔비디아 10-Q 제출 여부와 같은 날 브로드컴·어도비 실적",
+    "12/11(금) 미 연방정부 예산 시한, 비트코인 현물 ETF 자금 흐름"
   ],
   "sources": [
-    {"title": "U.S. Jobs Report November 2026: Payrolls Fall 6,000, Missing Forecasts - Babypips.com", "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"},
-    {"title": "November payrolls fell by 6,000, short of the 80,000 forecast; jobless rate 4.0% - Unusual Whales", "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"},
-    {"title": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report - Forbes", "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/"},
-    {"title": "Nvidia falls nearly 9% as Nasdaq drops more than 2% - PiQ", "url": "https://piqmarkets.com/story/nvidia-falls-nearly-9-as-nasdaq-drops-more-than-2"},
-    {"title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"},
-    {"title": "Bitcoin falls below $50,000 for the first time since August 2024 - TradingView News", "url": "https://www.tradingview.com/news/cryptobriefing:8bf0f37c8094b:0-bitcoin-falls-below-50-000-for-the-first-time-since-august-2024/"},
-    {"title": "Bitcoin Price Today, 4 December 2026: BTC Near $51,000 - Admirals", "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-4-december-2026"},
-    {"title": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도 - 서울신문", "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"},
-    {"title": "Gold Slides To $3,670 As Dollar Firms Near 20-Month High; Silver Sheds 4% - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-4-2026/"},
-    {"title": "Gold Price Today, Dec 4, 2026: Spot Rebounds to $3,711 as US Payrolls Fall - Eastern Herald", "url": "https://easternherald.com/market/gold-price-today-december-4-2026/"},
-    {"title": "Current price of oil as of December 4, 2026 - Fortune/Yahoo Finance", "url": "https://finance.yahoo.com/energy/articles/current-price-oil-december-4-111500470.html"}
+    {"title": "Stock Market Week Ahead (Dec 7-11): Fed Decision Wednesday, November CPI Thursday, Broadcom, Adobe and Costco Report - Regards of Wallstreet", "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"},
+    {"title": "United States 10-Year Bond Yield news - Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/512273"},
+    {"title": "Brent crude oil news - Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/511257"},
+    {"title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/"},
+    {"title": "Bitcoin Price Rebounds Above $47,000 After $40K Scare - Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"},
+    {"title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase - The Block", "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"},
+    {"title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Motley Fool", "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"},
+    {"title": "반도체주 반등 시도…삼성전자·SK하이닉스 프리마켓서 동반 상승 - 직썰", "url": "https://www.ziksir.com/news/articleView.html?idxno=155928"},
+    {"title": "원/달러 환율·코스피 4일 마감 - 연합뉴스(코리안센터)", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449732"}
   ]
 }
