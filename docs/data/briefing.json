@@ -1,58 +1,97 @@
 {
-  "generated_at": "2026-12-07T08:40:00+09:00",
-  "headline": "FOMC 앞두고 비트코인 4만 달러대 급락 후 반등…삼성전자 과매도 전환",
+  "generated_at": "2026-12-08T08:42:00+09:00",
+  "headline": "엔비디아 10-Q 지연 여파에 기술주 약세…FOMC 금리 인상 하루 앞",
   "bullets": [
-    "지난 브리핑 이후 신호가 바뀐 종목이 둘이에요. 비트코인은 하락 추세에서 과매도로(200일선보다 −34%), 삼성전자는 눌림목에서 과매도로(200일선보다 −21%) 바뀌었어요. 금도 과매도, S&P 500·나스닥 100·KOSPI는 눌림목, 엔비디아는 중립이에요.",
-    "비트코인은 6일(토) 4만 880달러 안팎까지 밀려 2024년 1월 이후 최저를 기록한 뒤, 앤트로픽·오픈AI가 최근 알려진 암호 취약점이 '당장의 위협은 아니다'라고 밝히면서 반등했어요(레이더 46,759.56달러, 1일 +8.7%, 1주 −22.0%).",
-    "9일(수) FOMC에서는 기준금리 0.25%p 인상(4.00~4.25%)이 선물시장에서 90% 안팎 확률로 반영돼 있어요. 미 10년물 국채금리는 4일 5% 안팎이었고, 브렌트유는 4일 배럴당 약 90.6달러로 하루 2% 넘게 내렸지만 주간으로는 약 3% 올랐어요.",
-    "엔비디아는 4일 분기보고서(10-Q) 지연 신고와 내부통제 중대 결함을 공시했어요. 회사는 9일까지 제출하겠다고 밝혔고, 주가는 4일 7.81% 내린 138.81달러로 마감했어요.",
-    "4일 코스피는 5.01% 내린 5,241.55, 원·달러 환율은 1,322.7원(오후 3시30분 기준)이었어요. 7일 아침 프리마켓에서는 삼성전자가 1.22% 오른 191,100원에 거래됐어요."
+    "이번 갱신에서 신호가 바뀐 종목은 없어요. 금·삼성전자는 과매도, S&P 500·나스닥 100·KOSPI는 눌림목, 비트코인은 하락 추세(200일선보다 −32%), 엔비디아는 중립이에요.",
+    "7일(현지) 뉴욕증시는 엔비디아가 분기보고서(10-Q) 지연과 내부통제 중대 결함 공시 여파로 5.72% 내리며 S&P 500이 1.02%, 나스닥 종합이 1.49% 하락했어요(레이더 엔비디아 129.89달러, 1일 −6.4%).",
+    "9일(수) FOMC에서는 기준금리 0.25%p 인상(4.00~4.25%)이 선물시장에서 94% 안팎 확률로 반영돼 있어요. 4일 발표된 11월 비농업 고용은 6천 명 감소로 예상(8만6천 명 증가)을 밑돌았고, 미 10년물 국채금리는 7일 5.0% 안팎에서 큰 변동이 없었어요.",
+    "7일 코스피는 1.90% 상승 출발했지만 외국인·기관 매도로 0.34% 내린 5,223.94에 마감했고, 삼성전자는 1.75% 내린 185,500원이었어요. 원·달러 환율은 8.3원 내린 1,314.4원(오후 3시30분)이었어요.",
+    "비트코인은 주말 4만 1천 달러 안팎까지 밀린 뒤 7일 4만 7천 달러대로 반등했지만, 지난주 현물 ETF에서 18억 달러가 빠져나가 역대 두 번째 규모의 주간 유출을 기록했어요. 브렌트유는 중동 공급 회복에 1.9% 내린 배럴당 89.89달러로 마감했어요."
   ],
   "assets": {
     "gold": {
-      "comment": "1주 +3.9%로 반등했지만 1개월로는 −7.1%예요(레이더 3,783.30달러). 200일선보다 14% 아래인 과매도 구간이고, 9일 FOMC 금리 인상 여부가 다음 변수예요.",
+      "comment": "달러 강세 속에 FOMC를 앞두고 7일 현물 기준 3,780달러 안팎으로 소폭 밀렸어요(레이더 3,800.80달러, 1주 +3.7%, 1개월 −6.7%). 200일선보다 13% 아래인 과매도 구간이에요.",
       "tone": "neutral"
     },
     "btc": {
-      "comment": "주말 4만 880달러 안팎까지 밀렸다가 AI 기업들의 암호 보안 해명에 반등했어요(레이더 46,759.56달러, 1일 +8.7%). 4일 현물 ETF에서 5억 3,570만 달러가 빠져나갔고, 신호는 과매도로 바뀌었어요.",
-      "tone": "neutral"
+      "comment": "주말 저점 이후 포지션 청산성 반등으로 4만 7천 달러대를 회복했어요(레이더 47,718.86달러, 1일 +2.8%, 1주 −19.8%). 다만 지난주 현물 ETF 순유출이 18억 달러에 달했고, 신호는 하락 추세예요.",
+      "tone": "negative"
     },
     "spx": {
-      "comment": "4일 고용 감소와 AI주 매도에 1.47% 내린 7,297.07로 마감했어요. 50일선 아래(RSI 45)의 눌림목 구간이고, 이번 주 FOMC·CPI가 주요 변수예요.",
+      "comment": "7일 엔비디아·테슬라 약세에 1.02% 내렸어요(레이더 7,213.59, 1일 −1.1%). 50일선 아래(RSI 41)의 눌림목 구간이고, 이번 주 FOMC·CPI가 주요 변수예요.",
       "tone": "negative"
     },
     "ndx": {
-      "comment": "엔비디아·브로드컴 등 반도체 급락으로 4일 2.59% 내렸어요(레이더 26,895.39). 장기 상승 흐름 속 조정인 눌림목 구간이고, 9일 브로드컴 실적이 대기 중이에요.",
+      "comment": "반도체·AI주 매도가 이어지며 레이더 기준 1일 −1.8%(26,415.26)를 기록했어요. AMD −4.98%, 브로드컴 −2.19%였고, 장기 상승 흐름 속 조정인 눌림목 구간이에요.",
       "tone": "negative"
     },
     "kospi": {
-      "comment": "4일 외국인이 9,578억 원 순매도하며 5.01% 내린 5,241.55로 마감했어요. 야간선물은 1.60% 반등했고, 눌림목 구간으로 분류돼요.",
+      "comment": "7일 장중 5,341선까지 올랐다가 AI 수익성 우려와 외국인 매도에 0.34% 내린 5,223.94로 마감했어요. 레이더 수치(5,241.55)는 이전 거래일 기준이고, 신호는 눌림목이에요.",
       "tone": "negative"
     },
     "nvda": {
-      "comment": "10-Q 지연과 내부통제 중대 결함 공시로 4일 7.81% 내린 138.81달러(1개월 −30.5%)로 마감했어요. 미 법무장관이 엔비디아·젠슨 황의 범죄 증거는 없다고 말했다는 보도가 나왔고, 신호는 중립이에요.",
+      "comment": "10-Q 지연·내부통제 결함, 대중국 수출통제 강화 우려로 7일 5.72% 하락했어요(레이더 129.89달러, 1개월 −30.3%). 씨티·UBS 등이 목표주가를 낮췄고, 10-Q 제출 기한은 9일이에요. 신호는 중립이에요.",
       "tone": "negative"
     },
     "samsung": {
-      "comment": "4일 6.07% 내린 188,800원으로 신호가 과매도로 바뀌었어요(200일선보다 −21%). 7일 프리마켓에서는 1.22% 오른 191,100원에 거래됐어요.",
-      "tone": "neutral"
+      "comment": "7일 반도체주 약세 속에 1.75% 내린 185,500원으로 마감했어요. 레이더 수치(188,800원)는 이전 거래일 기준이고, 200일선보다 21% 아래인 과매도 구간이에요.",
+      "tone": "negative"
     }
   },
   "watch": [
-    "12/9(수) FOMC 결정과 워시 의장 기자회견 — 0.25%p 인상 반영 확률 90% 안팎, 점도표 공개",
-    "12/10(목) 미 11월 소비자물가(CPI)와 미 10년물 5% 안팎 유지 여부",
-    "12/9 엔비디아 10-Q 제출 여부와 같은 날 브로드컴·어도비 실적",
-    "12/11(금) 미 연방정부 예산 시한, 비트코인 현물 ETF 자금 흐름"
+    "12/9(수) FOMC 결정 — 0.25%p 인상 반영 확률 94% 안팎, 1월 추가 인상 가능성 주목",
+    "12/9 엔비디아 10-Q 제출 기한과 같은 날 브로드컴 실적",
+    "12/10(목) 미 11월 소비자물가(CPI)와 이번 주 1,190억 달러 규모 국채 입찰",
+    "비트코인 현물 ETF 자금 흐름과 4만 5천 달러 지지선 여부"
   ],
   "sources": [
-    {"title": "Stock Market Week Ahead (Dec 7-11): Fed Decision Wednesday, November CPI Thursday, Broadcom, Adobe and Costco Report - Regards of Wallstreet", "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"},
-    {"title": "United States 10-Year Bond Yield news - Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/512273"},
-    {"title": "Brent crude oil news - Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/511257"},
-    {"title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/"},
-    {"title": "Bitcoin Price Rebounds Above $47,000 After $40K Scare - Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"},
-    {"title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase - The Block", "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"},
-    {"title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Motley Fool", "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"},
-    {"title": "반도체주 반등 시도…삼성전자·SK하이닉스 프리마켓서 동반 상승 - 직썰", "url": "https://www.ziksir.com/news/articleView.html?idxno=155928"},
-    {"title": "원/달러 환율·코스피 4일 마감 - 연합뉴스(코리안센터)", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449732"}
+    {
+      "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+    },
+    {
+      "title": "Why Nvidia Stock Dropped on Monday - The Motley Fool (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-dropped-monday-154751292.html"
+    },
+    {
+      "title": "Treasury Yields Hold Steady Before Fed Decision and $119 Billion in Auctions - TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/70339"
+    },
+    {
+      "title": "US 10-Year Treasury Note Yield - Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "title": "Stocks fall before Nvidia earnings, Fed meeting - Reuters (Kitco)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/stocks-fall-nvidia-earnings-fed-meeting"
+    },
+    {
+      "title": "외국인 이틀간 1조6000억 매도 폭탄 … 코스피 5223.94로 마감 - 뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750270.html"
+    },
+    {
+      "title": "2% 뛰던 코스피 상승분 반납…AI 불안에 5200선 마감 - 마이데일리",
+      "url": "https://www.mydaily.co.kr/page/view/2026120716045212397"
+    },
+    {
+      "title": "원·달러 환율 8.3원 내린 1314.4원 - 파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612071538006403"
+    },
+    {
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record - The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+    },
+    {
+      "title": "Bitcoin Holds Near $47,800 as a Position-Closing Bounce Meets Fed Week - The Library",
+      "url": "https://thelibraryestate.com/cryptocurrency-markets-north-american-session-report-bitcoin-holds-near-47800-as-a-position-closing-bounce-meets-fed-week-and-1-8-billion-in-weekly-etf-outflows-dec-7-2026/"
+    },
+    {
+      "title": "Gold Eases To $3,781 As Firm Dollar Sets The Tone Ahead Of Wednesday's Fed Decision - USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-7-2026/"
+    },
+    {
+      "title": "Oil Falls as Supply Recovery Outweighs Attacks - Rigzone (Bloomberg)",
+      "url": "https://www.rigzone.com/news/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article"
+    }
   ]
 }
