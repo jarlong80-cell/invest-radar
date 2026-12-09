@@ -1,101 +1,93 @@
 {
-  "generated_at": "2026-12-09T08:42:00+09:00",
-  "headline": "FOMC 결정 앞두고 미 증시 반등…비트코인은 하락 추세로 신호 전환",
+  "generated_at": "2026-12-10T08:50:00+09:00",
+  "headline": "연준 0.25%p 인상·2027년 추가 인상 시사…미 증시 보합, 비트코인 반등",
   "bullets": [
-    "이번 갱신에서 비트코인 신호가 과매도에서 하락 추세로 바뀌었어요. 200일선보다 32% 아래이고 200일선도 내려가는 중이에요(레이더 47,710.45달러, 1주 −20.0%). 금·삼성전자는 과매도, S&P 500·나스닥 100·KOSPI는 눌림목, 엔비디아는 중립이에요.",
-    "8일(현지) 뉴욕증시는 마이크로소프트(약 +4%)·팔란티어·크라우드스트라이크 등 소프트웨어주 강세로 하락세를 끊었어요. S&P 500은 0.48%, 나스닥 종합은 0.84% 올랐지만 엔비디아는 보합 바로 아래에서 마감했고 반도체주는 장중 반등 힘을 잃었어요.",
-    "연준은 9일(현지) 이틀간의 회의를 마치고 금리를 발표해요. 시장은 0.25%p 인상(현재 3.75~4.00%)을 압도적으로 예상하고, 예측시장의 인상 확률은 96% 안팎이에요. 7일 기준 미 10년물 국채금리는 5.01%였어요.",
-    "8일 코스피는 비반도체 순환매와 삼성전자·SK하이닉스의 막판 상승으로 2.00% 오른 5,328.41에 마감했어요. 외국인은 1조 원 안팎을 순매도했고, 원·달러 환율은 5.8원 오른 1,320.2원에 주간 거래를 마쳤어요.",
-    "브렌트유는 IEA의 공급과잉 전망과 OPEC+의 2027년 쿼터 동결 속에 4거래일 연속 내려 8일 아시아 장에서 배럴당 89달러대에 거래됐어요. 호르무즈 해협 유조선 피격 소식에도 하락 흐름이 이어졌어요."
+    "이번 갱신에서 신호가 바뀐 종목은 없어요. 금·삼성전자는 과매도, S&P 500·나스닥 100·KOSPI는 눌림목, 비트코인·엔비디아는 하락 추세예요. 레이더 1년 상승확률은 나스닥 100 74%, S&P 500 69%, 금·엔비디아 62%, KOSPI 58%, 삼성전자 56%, 비트코인 54%예요.",
+    "연준은 9일(현지) 기준금리를 0.25%p 올려 4.00~4.25%로 정했어요. 표결은 12대 0 만장일치였고, 점도표의 2027년 말 금리 중간값은 4.6%로 9월(4.1%)보다 높아져 추가 인상을 시사했어요. 다음 회의는 1월 27일이에요.",
+    "9일 뉴욕증시는 장중 약세를 딛고 보합권에서 마감했어요. S&P 500은 7,258.07(+0.01%), 나스닥 종합은 +0.16%, 다우는 −0.01%였고, 마이크론이 자사주 매입 제한 만료로 11% 넘게 오르며 반도체 ETF(SOXX)가 3% 이상 올랐어요. 미 10년물 국채금리는 4.94% 안팎으로 내려왔어요.",
+    "9일 코스피는 FOMC 경계감과 외국인 순매도(약 9,218억 원)에 1.27% 내린 5,260.88에 마감했어요. 삼성전자는 2.5%, SK하이닉스는 3% 안팎 내렸고, 원·달러 환율은 1,320.5원으로 1원 올랐어요.",
+    "유가는 미국 원유 재고 증가(API 기준 223만 배럴) 속에 브렌트 90달러대, WTI 82달러대에서 약보합이었어요. 호르무즈 해협 주변 상선 공격과 사우디 시설 피격 소식은 이어지고 있어요."
   ],
   "assets": {
     "gold": {
-      "comment": "FOMC 금리 인상 예상이 3,800달러 안착을 막으며 8일 현물 기준 0.25% 내린 3,778달러 안팎에 거래됐어요(레이더 3,789.50달러, 1주 +4.5%, 1개월 −7.0%). 200일선보다 13% 아래인 과매도 구간이에요.",
-      "tone": "neutral"
-    },
-    "btc": {
-      "comment": "8일 4만 7천 달러대에서 약보합을 보였고, 공포·탐욕 지수는 7로 '극단적 공포'였어요(레이더 47,710.45달러, 1개월 −36.0%). 지난주 현물 ETF에서 약 18억 달러가 빠졌고, 신호는 과매도에서 하락 추세로 바뀌었어요.",
+      "comment": "연준 결정 직후 달러지수가 105.2로 오르면서 2월물 금 선물이 3,759.80달러까지 1.3% 밀렸고, 11월 글로벌 금 ETF에서는 16억 달러가 빠졌어요(레이더 3,793.90달러, 1주 +3.1%, 1개월 −7.8%). 200일선보다 13% 아래인 과매도 구간이에요.",
       "tone": "negative"
     },
+    "btc": {
+      "comment": "주말 암호 기술 취약성 우려로 4만 1천 달러 아래까지 밀렸다가 9일 숏 청산과 저가 매수로 5만 달러대를 회복했고, 미 현물 ETF로는 7~8일 6억 달러 넘게 들어왔어요(레이더 49,623.74달러, 1일 +4.9%, 1개월 −34.0%). 신호는 하락 추세예요.",
+      "tone": "neutral"
+    },
     "spx": {
-      "comment": "8일 소프트웨어주 반등에 0.48% 올라 연속 하락을 멈췄어요(레이더 7,260.48, 1일 +0.5%, 1주 −1.9%). 200일선이 오르는 장기 상승 흐름 속 조정인 눌림목 구간이에요.",
+      "comment": "금리 인상과 2027년 추가 인상 시사에도 9일 7,258.07(+0.01%)로 보합 마감했어요. 레이더 수치(7,180.42, 1일 −1.1%)는 장 마감 전 기준이고, 200일선이 오르는 흐름 속 조정인 눌림목 구간이에요.",
       "tone": "neutral"
     },
     "ndx": {
-      "comment": "마이크로소프트 주도로 나스닥 100이 1% 안팎 올랐지만 엔비디아·AMD·마이크론은 약세였어요(레이더 26,704.28, 1일 +1.0%). 신호는 눌림목이에요.",
+      "comment": "마이크로소프트가 장중 3% 넘게 밀렸지만 마이크론(+11.1%) 등 반도체 반등으로 나스닥 종합은 0.16% 올랐어요. 레이더 수치(26,455.66, 1일 −0.9%)는 장 마감 전 기준이고, 신호는 눌림목이에요.",
       "tone": "neutral"
     },
     "kospi": {
-      "comment": "8일 외국인 순매도에도 비반도체 순환매와 반도체 대형주 막판 상승으로 2.00% 오른 5,328.41에 마감했어요. 레이더 수치(5,223.94)는 이전 거래일 기준이고, 신호는 눌림목이에요.",
-      "tone": "positive"
-    },
-    "nvda": {
-      "comment": "10-Q 지연과 내부통제 중대 결함 공시 이후 약세가 이어지다 8일엔 보합 바로 아래로 마감했어요(레이더 130.52달러, 1주 −16.6%, 1개월 −30.0%). 연장된 10-Q 제출 기한은 9일이며, 놓치면 나스닥 결함 통지 절차가 시작돼요. 신호는 중립이에요.",
+      "comment": "9일 FOMC 경계감과 외국인·기관 동반 순매도에 1.27% 내린 5,260.88에 마감했어요. 레이더 수치(5,328.41, 1일 +2.0%)는 8일 종가 기준이고, 신호는 눌림목이에요.",
       "tone": "negative"
     },
-    "samsung": {
-      "comment": "8일 장 막판 오름세로 전환해 0.81% 오른 187,000원에 마감했어요. 레이더 수치(185,500원)는 이전 거래일 기준이고, 200일선보다 23% 아래인 과매도 구간이에요.",
+    "nvda": {
+      "comment": "10-Q 제출 기한인 9일 SEC 공시 시스템에 10월 25일 마감 분기 10-Q가 올라왔고, 주가는 132.82달러(+2.28%)로 마감했어요. 레이더 수치(129.40달러, 1주 −14.7%, 1개월 −27.5%)는 장 마감 전 기준이고, 신호는 하락 추세예요. 10일에는 젠슨 황의 하원 정보위 비공개 출석이 예정돼 있어요.",
       "tone": "neutral"
+    },
+    "samsung": {
+      "comment": "9일 반도체 대형주 조정 속에 2.5% 안팎 내린 18만 2천 원대에 마감했어요. 레이더 수치(187,000원)는 8일 종가 기준이고, 200일선보다 22% 아래인 과매도 구간이에요.",
+      "tone": "negative"
     }
   },
   "watch": [
-    "12/9(수, 한국시간 10일 새벽) FOMC 금리 결정과 점도표 — 0.25%p 인상 예상, 1월 추가 인상 여부 주목",
-    "12/9 엔비디아 10-Q 제출 기한, 12/10 젠슨 황 하원 정보위원회 출석",
-    "12/10(목) 미국 11월 소비자물가(CPI) 발표",
-    "비트코인 현물 ETF 자금 흐름과 주간 종가 4만 6천 달러선 유지 여부"
+    "12/10(목, 한국시간 22:30) 미국 11월 소비자물가(CPI) — WSJ 집계 예상치 전월 대비 −0.1%, 근원 +0.3%",
+    "12/10 젠슨 황 하원 정보위원회 비공개 출석",
+    "12/17(목) 마이크론 실적 발표 — 반도체주 흐름 가늠",
+    "비트코인 현물 ETF 자금 유입 지속 여부와 5만 달러선 회복 유지"
   ],
   "sources": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      "title": "Fed Rate Decision Raises Rates to 4% to 4.25% as Payroll Growth Stalls - StockTitan",
+      "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
     },
     {
-      "title": "The Fed is set to raise rates this week. Its next move is less clear. - Yahoo Finance",
-      "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html"
+      "title": "S&P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes - Vista Partners",
+      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
     },
     {
-      "title": "Gold holds above $3,780 as the Fed meets: hike priced at 96% - The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/gold-holds-3780-fed-hike-96-percent-bills-4-37-percent-december-8-2026"
+      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
     },
     {
-      "title": "Gold Slips To $3,779 Ahead Of Wednesday's Fed Decision - USAGOLD",
-      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-8-2026/"
+      "title": "Gold price today: Gold slides 1.3% as Fed hikes and signals more in 2027 - Invezz",
+      "url": "https://invezz.com/ng/news/2026/12/09/gold-price-today-gold-slides-13percent-as-fed-hikes-and-signals-more-in-2027/"
     },
     {
-      "title": "Fed meeting begins: Bitcoin price slips before rate call - CryptoTicker",
-      "url": "https://cryptoticker.io/en/fed-meeting-begins-bitcoin-price-slips-to-47000/"
+      "title": "Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/12/09/bitcoin-prices-surge-as-markets-bounce-back-from-cryptography-fears/"
     },
     {
-      "title": "Bitcoin and Ethereum ETFs Suffer Historic Weekly Outflows - CoinAlertNews",
-      "url": "https://coinalertnews.com/news/2026/12/07/bitcoin-ethereum-etf-weekly-outflows"
+      "title": "NVIDIA Corp Form 10-Q (quarter ended Oct 25, 2026) - SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
     },
     {
-      "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9 - The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+      "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html"
     },
     {
-      "title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls - StockAnalysis",
-      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+      "title": "코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 … 5260선 후퇴 - 뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html"
     },
     {
-      "title": "US futures edge higher as Nvidia rebounds before Fed meeting - PiQ",
-      "url": "https://piqmarkets.com/story/us-futures-edge-higher-as-nvidia-rebounds-before-fed-meeting"
+      "title": "코스피 1.27% 내린 5260.88 마감…삼성전자·SK하이닉스 약세 - 국제뉴스",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777027"
     },
     {
-      "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심' - 머니투데이",
-      "url": "https://www.mt.co.kr/stock/2026/12/08/2026120815252393399"
+      "title": "Brent Crude Oil Price Today, Dec 9, 2026: Brent declines 0.3% to $90.5, WTI at $82 - HDFC Sky",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
     },
     {
-      "title": "외인 코스피 1조 순매도에…달러·원 환율 1320.2원 마감(종합) - 뉴스1",
-      "url": "https://www.news1.kr/finance/market-exr/6379993"
-    },
-    {
-      "title": "Brent Slips Below $90 as OPEC+ Holds Output Steady Into 2027 and the IEA Sees a Surplus - Narrowit",
-      "url": "https://www.narrowit.com/news/brent-below-90-opec-holds-quotas-iea-surplus-2026-12-08"
-    },
-    {
-      "title": "Dec 8 Market Wrap: Gold Eases Off Two-Week High, Oil Falls Over 2% Ahead of Fed Hike - FXBrokerTrust",
-      "url": "https://www.fxbrokertrust.com/insights/dec-8-market-wrap-gold-eases-off-twoweek-high-oil-falls-over-2-ahead-of-fed-hike"
+      "title": "Consumer Price Index Seen Down 0.1% Over Month — Data Week Ahead - Morningstar (Dow Jones)",
+      "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
     }
   ]
 }
