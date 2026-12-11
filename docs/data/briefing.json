@@ -1,59 +1,62 @@
 {
-  "generated_at": "2026-12-11T08:45:00+09:00",
-  "headline": "미 CPI 3.7%·AI 투자 우려에 뉴욕증시 3%대 급락…엔비디아·비트코인 약세",
+  "generated_at": "2026-12-12T08:46:00+09:00",
+  "headline": "코스피 5.36% 급락 뒤 뉴욕은 기술주 반등…유가 6% 급락",
   "bullets": [
-    "지난 브리핑 이후 KOSPI 신호가 눌림목에서 중립(200일선 근처, 뚜렷한 추세·과열 신호 없음)으로 바뀌었어요. 금·삼성전자는 과매도, S&P 500·나스닥 100은 눌림목, 비트코인·엔비디아는 하락 추세예요. 레이더 1년 상승확률은 나스닥 100 75%, S&P 500 69%, 금·엔비디아 61%, KOSPI 58%, 삼성전자 56%, 비트코인 53%예요.",
-    "10일(현지) 발표된 미국 11월 소비자물가는 전월 대비 −0.1%, 전년 대비 3.7% 올랐고, 근원물가는 전월 대비 0.2%, 전년 대비 2.9% 올랐어요. 에너지 가격이 4.6% 내린 영향이 컸어요. 다음 CPI(12월분)는 1월 13일 발표예요.",
-    "같은 날 뉴욕증시는 S&P 500 −2.91%(7,046.57), 나스닥 종합 −3.03%, 다우 −3.13%로 크게 내렸어요. 엔비디아가 투자한 데이터센터 업체 Nscale이 자금 조달을 이유로 웨스트버지니아 부지 공사를 멈췄다는 소식이 AI 투자 우려를 키웠고, 대형 은행주도 약세였어요. 미 10년물 국채금리는 4.92%로 내려왔어요.",
-    "10일 코스피는 브로드컴 호실적과 FOMC 불확실성 해소로 1.71% 오른 5,351.09에 마감했어요(삼성전자 +2.47%, SK하이닉스 +3.17%). 외국인은 4,598억 원을 순매도해 5거래일째 매도했고, 원·달러 환율은 1.3원 오른 1,321.2원이었어요.",
-    "유가는 미국 원유 재고 증가(EIA 240만 배럴)와 달러 강세 속에 브렌트 89달러대, WTI 81달러대로 약보합이었어요."
+    "이번 갱신에서 바뀐 신호는 없어요. 금·비트코인·삼성전자는 과매도, S&P 500·나스닥 100은 눌림목, KOSPI는 중립, 엔비디아는 하락 추세예요. 레이더 1년 상승확률은 나스닥 100 74%, S&P 500 69%, 금·엔비디아 61%, KOSPI 57%, 삼성전자 56%, 비트코인 53%예요.",
+    "11일 코스피는 전날 미국 증시 급락과 AI 인프라 자금조달 우려에 5.36% 내린 5,064.32에 마감했어요. 외국인은 약 2조6,909억 원을 순매도해 6거래일째 팔았고, 장 초반 매도 사이드카가 발동됐어요. 원·달러 환율은 6.5원 오른 1,327.7원에 주간 거래를 마쳤어요.",
+    "11일(현지) 뉴욕증시는 브로드컴(+8.72%)과 반도체주 반등에 나스닥 종합 +1.09%, S&P 500 +0.27%로 올랐고 다우는 −0.31%였어요. 주간으로는 S&P 500이 약 3.2%, 나스닥이 2.5% 내렸어요.",
+    "연준은 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했고 내년 추가 인상을 시사했어요. CME FedWatch 기준 1월 추가 인상 확률은 약 77%로 반영됐고, 달러는 21개월 고점 부근에서 7주 연속 상승했어요. 미 10년물 금리는 4.9% 안팎이에요.",
+    "유가는 미 하원의 이란 전쟁 제한 결의안 통과와 이스라엘 총리 교체로 위험 프리미엄이 빠지며 하루 6% 안팎 급락했어요. WTI는 77.20달러, 브렌트는 84.77달러로 8월 이후 최저이고, 주간으로 각각 7% 넘게 내렸어요."
   ],
   "assets": {
     "gold": {
-      "comment": "연준 인상 후 달러 강세 속에 10일 금이 2.25% 내린 3,716달러 선으로 밀렸어요(레이더 3,719.90달러, 1일 −2.2%, 1개월 −7.7%). 200일선보다 15% 아래, 역사상 하위 1% 이격의 과매도 구간이에요.",
+      "comment": "연준 인상과 달러 강세 속에 이번 주 약세를 이어갔고, 11일 COMEX 12월물은 3,720.60달러로 소폭 내렸어요(레이더 3,742.80달러, 1일 −0.1%, 1개월 −6.4%). 200일선보다 14% 아래, 역사상 하위 2% 이격의 과매도 구간이에요.",
       "tone": "negative"
     },
     "btc": {
-      "comment": "연준 인상과 증시 급락 속에 5만 달러 아래로 다시 내려왔고, 공포·탐욕 지수는 5(극단적 공포)예요. 미 현물 ETF로는 7~9일 사흘간 8억 900만 달러가 순유입됐어요(레이더 47,441.21달러, 1일 −5.9%, 1개월 −35.6%). 신호는 하락 추세예요.",
+      "comment": "연준 인상 이후 위험자산 약세 속에 11일 오전 4만6천 달러대에서 거래됐어요(레이더 46,534.81달러, 1일 −0.7%, 1주 +2.6%, 1개월 −37.1%). 200일선보다 33% 아래인 과매도 구간이에요.",
       "tone": "negative"
     },
     "spx": {
-      "comment": "CPI 3.7%와 AI 데이터센터 공사 중단 소식에 10일 2.91% 내린 7,046.57로 마감했어요. 레이더 수치(7,071.80, 1일 −2.6%, 1주 −4.5%)는 장 마감 전 기준이고, 200일선이 오르는 흐름 속 조정인 눌림목 구간이에요.",
-      "tone": "negative"
-    },
-    "ndx": {
-      "comment": "엔비디아 등 AI 관련주 약세로 나스닥 종합이 3.03% 내렸고, 나스닥 100 추종 ETF(QQQ)도 3.23% 내렸어요. 레이더 수치(26,116.99, 1일 −2.7%, 1주 −5.4%)는 장 마감 전 기준이고, 신호는 눌림목이에요.",
-      "tone": "negative"
-    },
-    "kospi": {
-      "comment": "10일 브로드컴 호실적과 FOMC 소화로 반도체가 이끌며 1.71% 오른 5,351.09에 마감했지만 외국인은 5거래일째 순매도했어요. 레이더 수치(5,260.88, 1일 −1.3%)는 9일 종가 기준이고, 신호는 눌림목에서 중립으로 바뀌었어요.",
+      "comment": "목요일 3% 가까운 급락 뒤 11일 0.27% 올랐지만 주간으로는 약 3.2% 내렸어요. 레이더 수치(7,080.80, 1일 +0.5%, 1주 −3.0%)는 장 마감 전 기준이고, 200일선이 오르는 흐름 속 조정인 눌림목 구간(RSI 38)이에요.",
       "tone": "neutral"
     },
+    "ndx": {
+      "comment": "브로드컴이 AI 칩 매출 전망에 8.72% 오르는 등 반도체주가 반등해 나스닥 종합이 1.09% 올랐어요. 레이더 수치(26,328.95, 1일 +1.3%, 1주 −2.1%) 기준 신호는 눌림목이에요.",
+      "tone": "neutral"
+    },
+    "kospi": {
+      "comment": "11일 외국인 2조7천억 원 가까운 순매도 속에 5.36% 급락한 5,064.32로 마감했어요. 레이더 수치(5,351.09)는 10일 종가 기준이라 11일 급락이 아직 반영되지 않았고, 신호는 중립이에요.",
+      "tone": "negative"
+    },
     "nvda": {
-      "comment": "10일 젠슨 황이 AI 칩 중국 밀반입 의혹과 관련해 하원 정보위 비공개 청문회에 출석했고, 앞서 제출한 분기보고서에는 수출통제 관련 벌금 가능성이 '중대할 수 있다'고 적혔어요. 장중 4.9% 안팎 내려 10월 고점 대비 약 48% 아래에 있어요(레이더 126.76달러, 1일 −4.6%, 1개월 −24.8%). 신호는 하락 추세예요.",
+      "comment": "젠슨 황은 10일 하원 정보위에서 칩의 중국 우회 반출을 인정하고, 베라 루빈을 지역 클라우드 업체에 엔비디아가 소유권을 유지하는 방식으로만 공급하겠다고 밝혔어요. 이번 주 16% 가량 내린 뒤 11일 반등했어요(레이더 128.10달러, 1일 +2.0%, 1주 −7.7%, 1개월 −26.1%). 신호는 하락 추세예요.",
       "tone": "negative"
     },
     "samsung": {
-      "comment": "10일 브로드컴 호실적에 반도체주가 반등하며 2.47% 올랐어요. 레이더 수치(182,400원, 1주 −6.7%)는 9일 종가 기준이고, 200일선보다 24% 아래인 과매도 구간이에요.",
-      "tone": "positive"
+      "comment": "11일 코스피 급락 속에 5.89% 내린 175,900원으로 마감했어요. 레이더 수치(186,900원)는 10일 종가 기준이고, 200일선보다 22% 아래인 과매도 구간이에요.",
+      "tone": "negative"
     }
   },
   "watch": [
-    "12/11 미국 증시 급락 이후 아시아 증시 반응과 외국인 순매도 지속 여부",
-    "12/17(목) 영란은행(BoE)·유럽중앙은행(ECB) 금리 결정, 12/18(금) 일본은행(BoJ) 금리 결정",
-    "엔비디아 칩 밀반입 의혹 조사와 수출통제 관련 벌금 가능성 후속 보도",
-    "비트코인 현물 ETF 자금 흐름과 5만 달러선 회복 여부"
+    "12/14(현지) 오라클 실적, 12/17 마이크론 실적 — AI 인프라 투자·자금조달 우려의 향방",
+    "12/17(목) 영란은행·유럽중앙은행 금리 결정, 12/18(금) 일본은행 금리 결정",
+    "12/17 러트닉 상무장관의 상원 은행위 증언 등 엔비디아 칩 반출 조사 후속 일정",
+    "코스피 외국인 순매도 지속 여부와 이란·중동 정세에 따른 유가 변동"
   ],
   "sources": [
-    {"title": "Consumer Price Index Summary - November 2026 - BLS", "url": "https://www.bls.gov/news.release/cpi.nr0.htm"},
-    {"title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"},
-    {"title": "[마감시황] 3% 급등했던 코스피…외국인 '팔자'에 5351.09 마감 - 뉴스핌", "url": "https://www.newspim.com/news/view/20261210001022"},
-    {"title": "[환율마감] 연준보단 증시…원·달러 소폭 상승, 사흘째 1320원 중심 횡보 - 이투데이", "url": "https://www.etoday.co.kr/news/view/2659502"},
-    {"title": "[KRX 마감 | 12월 10일] 코스피 5350선 회복…美 반도체 훈풍에 1.71% 상승 - 마켓타임스", "url": "https://markettimes.co.kr/2026/12/10/krx-%EB%A7%88%EA%B0%90-12%EC%9B%94-10%EC%9D%BC-%EC%BD%94%EC%8A%A4%ED%94%BC-5350%EC%84%A0-%ED%9A%8C%EB%B3%B5-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9B%88%ED%92%8D%EC%97%90-171-%EC%83%81%EC%8A%B9/"},
-    {"title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China - Yahoo Finance(Decrypt)", "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-fall-jensen-huang-210722958.html"},
-    {"title": "Bitcoin price today: ETFs add $809M in three days as BTC slides after Fed - Invezz", "url": "https://invezz.com/ie/news/2026/12/10/bitcoin-price-today-etfs-add-dollar809m-in-three-days-as-btc-slides-after-fed/"},
-    {"title": "Gold and Oil Prices Today, December 10, 2026: Gold Drops 1.7% as Brent Falls Below $90 - Profile News", "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/"},
-    {"title": "Oil Prices Today, December 10, 2026: Brent Edges Down 0.14% To $89.60 - HDFC Sky", "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-10-2026-brent-edges-down-0-14percent-to-89-60-as-supply-surplus-looms-stronger-dollar-weighs"},
+    {"title": "[마감시황] 코스피, 외인 2.7조 매도에 5.36% 급락…삼전·SK하이닉스 동반 추락 - 아주경제", "url": "https://www.ajunews.com/view/20261211153840200"},
+    {"title": "코스피, 허리 필 새 없이 또 '검은 금요일'… 외국인 2.6조원 순매도 - 세계일보", "url": "https://www.segye.com/newsView/20261211512410"},
+    {"title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비 - 머니투데이", "url": "https://mt.co.kr/stock/2026/12/11/2026121116074878068"},
+    {"title": "[e마켓클로징] 코스피 5.36% 급락 5064···외국인 2.7조 매도 - 시사저널e", "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425744"},
+    {"title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"},
+    {"title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"},
+    {"title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook - Business Recorder(Reuters)", "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook"},
+    {"title": "Market Report: Oil Settles About 6% Lower, Lowest Since August (Dec 11, 2026) - The Library", "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/"},
+    {"title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes - EnergyNow", "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"},
+    {"title": "Current price of Bitcoin for December 11, 2026 - Fortune", "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"},
+    {"title": "Jensen Huang Told Congress ... NVIDIA Has Tumbled 16% This Week - 24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/11/jensen-huang-told-congress-his-affair-with-a-suspected-chinese-spy-was-a-serious-personal-mistake-nvidia-has-tumbled-16-this-week-as-lawmakers-question-his-future/"},
+    {"title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China - Decrypt", "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"},
     {"title": "Economic Calendar - Week of Dec 14, 2026 - ThriveInMarkets", "url": "https://thriveinmarkets.com/calendar/2026-12-14/"}
   ]
 }
