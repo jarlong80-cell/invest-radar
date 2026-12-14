@@ -1,61 +1,60 @@
 {
-  "generated_at": "2026-12-14T08:55:00+09:00",
-  "headline": "연준 인상 뒤 첫 주…오라클·마이크론 실적과 3개 중앙은행 결정 대기",
+  "generated_at": "2026-12-15T08:40:00+09:00",
+  "headline": "미 기술주 하락·추가 인상 베팅 속 오늘 밤 PPI, 17일 마이크론·ECB",
   "bullets": [
-    "이번 갱신에서 바뀐 신호는 없어요. 11일 급락이 반영되며 금·KOSPI·삼성전자는 과매도, S&P 500·나스닥 100은 눌림목, 비트코인·엔비디아는 하락 추세로 분류돼요. 레이더 1년 상승확률은 나스닥 100 75%, S&P 500 70%, 엔비디아 61%, 금 60%, KOSPI 58%, 삼성전자 57%, 비트코인 54%예요.",
-    "연준은 9일 만장일치로 기준금리를 0.25%p 올려 4.00~4.25%로 정했고, 점도표 중간값은 2027년 두 차례 추가 인상을 가리켜요(18명 중 8명은 세 차례). 미 10년물 금리는 10일 4.93%로 마감해 한 주 전 5.08%에서 내려왔고, 11일 낮에는 4.88% 안팎에서 거래됐어요.",
-    "유가는 미 하원의 이란 전쟁 관여 제한 결의안 통과(213-208)와 네타냐후 총리 퇴진으로 전쟁 프리미엄이 빠지며 11일 브렌트 84.77달러(−6.0%), WTI 77.20달러로 마감했어요. 브렌트는 8월 7일 이후 최저이고 주간으로 7.5% 내렸어요.",
-    "11일 코스피 급락에는 영국 네오클라우드 엔스케일의 미국 데이터센터 공사 일시 중단 등 AI 인프라 자금조달 우려와 연준 긴축 전망이 겹쳤어요. 외국인은 SK하이닉스 약 9,466억 원, 삼성전자 약 8,986억 원을 순매도했고, 두 종목의 코스피 시가총액 비중은 44.58%로 5월 초 이후 가장 낮아졌어요.",
-    "주말 비트코인은 4만7천 달러대 후반에서 거래됐어요. 일요일 종가가 약 4만6,500달러를 넘겨야 사상 최장인 10주 연속 주간 하락을 피할 수 있다는 분석이 나왔어요."
+    "이번 갱신에서 바뀐 신호는 없어요. 금·비트코인·KOSPI·삼성전자는 과매도, S&P 500·나스닥 100은 눌림목, 엔비디아는 하락 추세로 분류돼요. 레이더 1년 상승확률은 나스닥 100 74%, S&P 500 70%, 엔비디아 62%, 금 60%, KOSPI 58%, 삼성전자 57%, 비트코인 53%예요.",
+    "14일 뉴욕 증시는 크리스마스 전 마지막 온전한 거래 주간을 하락으로 시작했어요. 엔비디아가 장중 2% 넘던 상승분을 반납했고, 오라클 실적 발표를 앞둔 매도와 보잉 4% 하락이 겹쳤어요. 오라클은 장 마감 뒤 실적을 발표했어요.",
+    "연준은 9일 기준금리를 4.00~4.25%로 0.25%p 올렸고, CME 페드워치 기준 1월 추가 인상 확률은 85%로 반영돼 있어요. 미 2년·10년물 금리 차는 약 12bp로 2년 만의 최저 수준 부근까지 좁혀졌고, 10년물은 4.8%대 후반에서 움직였어요.",
+    "14일 코스피는 11일 5%대 급락 뒤 기관 순매수에 1.32% 반등했고 코스닥은 3.71% 올랐어요. 외국인은 코스피에서 순매도를 이어갔어요(레이더의 KOSPI·삼성전자 값은 11일 종가 기준). 원/달러 환율은 위험선호 회복과 유가 하락, 연말 네고 물량에 5.4원 내린 1,322.3원에 마감했어요.",
+    "유가는 지난주 7%대 급락 뒤 14일 중동발 공격 소식에 반등해 브렌트 85달러대, WTI 78달러 안팎에서 거래됐어요. 미국 원유 재고는 5주 연속 늘었고, 자산운용사의 WTI 포지션은 순매도로 돌아섰어요."
   ],
   "assets": {
     "gold": {
-      "comment": "11일 장중 3,641달러까지 내렸다가 달러·미 국채금리 하락에 현물 기준 1% 넘게 반등했지만 주간으로는 약 1.7% 내렸어요. 레이더 3,743.70달러(1일 −0.1%, 1개월 −6.4%), 200일선보다 14% 아래로 역사상 하위 2% 이격인 과매도 구간이에요.",
-      "tone": "neutral"
-    },
-    "btc": {
-      "comment": "13일 0.7% 오른 4만7,900달러대에서 거래됐고, 11일 현물 ETF는 약 1억9,720만 달러 순유출이었지만 주간으로는 약 5억7,100만 달러 순유입이었어요. 레이더 47,949.65달러(1주 +3.3%, 1개월 −29.7%), 200일선보다 31% 아래이고 200일선도 하락 중인 하락 추세예요.",
-      "tone": "neutral"
-    },
-    "spx": {
-      "comment": "11일 소폭 올랐지만 주간으로는 내렸고, 이번 주 15일 PPI·16일 소매판매와 오라클(14일)·마이크론(17일) 실적이 주목돼요. 레이더 7,066.17(1일 +0.3%, 1주 −3.2%), 200일선이 오르는 흐름 속 조정인 눌림목(RSI 37)이에요.",
-      "tone": "neutral"
-    },
-    "ndx": {
-      "comment": "11일 S&P 500보다 큰 폭으로 올랐지만, 14일 오라클·17일 마이크론 실적이 AI 인프라 투자 우려의 시험대로 꼽혀요. 레이더 26,312.85(1일 +1.3%, 1주 −2.2%), 신호는 눌림목(RSI 43)이에요.",
-      "tone": "neutral"
-    },
-    "kospi": {
-      "comment": "11일 5%대 급락한 5,064.32로 마감했어요(레이더 1일 −5.4%). 증권가에서는 헤지펀드 디레버리징과 낮은 CTA 주식 비중을 들어 이번 주 반등 출발을 예상하면서도 오라클·마이크론 실적 전까지 외국인 매수 복귀는 제한적일 수 있다고 봤어요. 200일선보다 22% 아래인 과매도 구간이에요.",
+      "comment": "연준의 추가 인상 기조에 14일 현물 금이 1%대 하락해 3,600달러대 후반에서 거래됐어요. 한국은행이 13년 만에 실물 금을 매입했다는 세계금협회 자료도 나왔어요. 레이더 3,690.00달러(1일 −1.4%, 1개월 −5.1%), 200일선보다 15% 아래로 역사상 하위 1% 이격인 과매도 구간이에요.",
       "tone": "negative"
     },
+    "btc": {
+      "comment": "추가 긴축 전망 속에 14일 2% 넘게 내리며 4만7천 달러 부근까지 밀렸어요. 지난주 현물 ETF는 11일 약 1억9,720만 달러 순유출이었지만 주간으로는 약 5억7,100만 달러 순유입이었어요. 레이더 46,563.93달러(1일 −2.1%, 1개월 −27.4%), 200일선보다 33% 아래인 과매도 구간이에요.",
+      "tone": "negative"
+    },
+    "spx": {
+      "comment": "기술주 약세와 보잉 하락에 14일 내렸고 변동성지수(VIX)는 24선으로 올랐어요. 15일 PPI, 이번 주 소매판매와 18일 분기 옵션 만기가 대기 중이에요. 레이더 7,010.38(1일 −0.8%, 1주 −2.9%), 200일선이 오르는 흐름 속 조정인 눌림목(RSI 35)이에요.",
+      "tone": "negative"
+    },
+    "ndx": {
+      "comment": "AI 투자 자금 우려 속 반도체주 중심으로 14일 내렸고, 오라클(14일 장 마감 후)과 마이크론(17일 장 마감 후) 실적이 AI 인프라 수요의 시험대로 꼽혀요. 레이더 26,098.05(1일 −0.8%, 1개월 −6.6%), 신호는 눌림목(RSI 41)이에요.",
+      "tone": "negative"
+    },
+    "kospi": {
+      "comment": "14일 1.32% 반등해 장중 5,190선까지 올랐지만 외국인은 전기·전자 업종을 중심으로 순매도했어요. 전문가들은 기술적 반발 매수로 보며 오라클·마이크론 실적과 미국 PPI를 변수로 꼽았어요. 레이더는 11일 종가 5,064.32(1일 −5.4%) 기준으로 200일선보다 22% 아래인 과매도 구간이에요.",
+      "tone": "neutral"
+    },
     "nvda": {
-      "comment": "칩 중국 우회 반출 의혹과 관련해 17일 러트닉 상무장관이 상원 은행위에서 증언할 예정이고, 젠슨 황의 추가 증언은 확정되지 않았어요. 레이더 127.53달러(1일 +1.6%, 1주 −8.1%, 1개월 −26.5%), 200일선보다 36% 아래인 하락 추세예요.",
+      "comment": "14일 장중 상승분을 반납하고 약 1.8% 내렸어요. 젠슨 황 관련 수출 규정 준수 조사와 AI 자금조달 위험 공시가 부담으로 꼽히고, 17일 러트닉 상무장관의 상원 증언이 예정돼 있어요. 레이더 125.05달러(1일 −1.9%, 1개월 −23.1%), 200일선보다 37% 아래이고 200일선도 하락 중인 하락 추세예요.",
       "tone": "negative"
     },
     "samsung": {
-      "comment": "11일 5.89% 내린 175,900원으로 마감했고 외국인 순매도 2위 종목이었어요. 레이더 기준 200일선보다 27% 아래로 역사상 하위 1% 이격인 과매도 구간이에요.",
-      "tone": "negative"
+      "comment": "14일 코스피 반등에도 0.23% 내렸고, SK하이닉스는 2.23% 올랐어요. 레이더는 11일 종가 175,900원(1일 −5.9%) 기준으로 200일선보다 27% 아래, 역사상 하위 1% 이격인 과매도 구간이에요.",
+      "tone": "neutral"
     }
   },
   "watch": [
-    "12/14(현지) 오라클 실적, 12/17 마이크론·나이키 실적 — AI 인프라 투자·자금조달 우려의 향방",
-    "12/15 미 11월 PPI, 12/16 11월 소매판매·산업생산 — 연준 1월 추가 인상 기대에 영향",
-    "12/17 영란은행·유럽중앙은행, 12/18 일본은행 금리 결정(로이터 조사상 세 곳 모두 0.25%p 인상 예상)",
-    "12/17 러트닉 상무장관 상원 은행위 증언(엔비디아 칩 반출 조사), 12/18 쿼드러플 위칭"
+    "15일(현지) 미국 11월 생산자물가(PPI)와 뉴욕연은 윌리엄스 총재 발언, 15일 트럼프·시진핑 마러라고 만찬",
+    "17일 마이크론 실적(장 마감 후), 러트닉 상무장관 상원 증언, ECB 통화정책 결정(0.25%p 인상 완전 반영)",
+    "이번 주 미국 11월 소매판매와 18일 분기 옵션 동시 만기(트리플 위칭)",
+    "중동 공격 주장(미확인)과 유조선 피해 소식에 따른 유가 변동"
   ],
   "sources": [
-    {"title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank", "url": "https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-interest-rate.html"},
-    {"title": "The Fed Just Raised Rates. 5 Economic Reports This Week Could Shake Wall Street - 24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/13/the-fed-just-raised-rates-5-economic-reports-this-week-could-shake-wall-street/"},
-    {"title": "Traders & Quants — Sunday Look Ahead (Dec 13, 2026) - FinancialMarkets", "url": "https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-6b74"},
-    {"title": "Oil Price Today: Brent $84.77 After a 7.5% Weekly Drop - FinanceFeeds", "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"},
-    {"title": "Gold prices rebound - Business Recorder(Reuters)", "url": "https://www.brecorder.com/news/40453350/gold-prices-rebound"},
-    {"title": "Precious Metals — Daily Briefing: Gold Holds Friday's Rebound Into the Weekend (Dec 13, 2026) - The Library", "url": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-holds-fridays-rebound-into-the-weekend-ahead-of-three-central-bank-decisions-dec-13-2026/"},
-    {"title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"},
-    {"title": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback - 24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/"},
-    {"title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망 - 한국경제", "url": "https://www.hankyung.com/article/2026121368947"},
-    {"title": "[주간증시전망] 美·中 정상회담·PPI 주목…\"다음주 코스피 5000~5900선 전망\" - 이투데이", "url": "https://www.etoday.co.kr/news/view/2659961"},
-    {"title": "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks - FXEmpire", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"},
-    {"title": "Micron, Oracle and Nike Report Earnings in the Week of December 14 - StockTitan", "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026"}
+    {"title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"},
+    {"title": "U.S. Treasury yields waver as investors weigh further rate hikes - WOL(CNBC)", "url": "https://www.wol.com/2026/12/14/treasury-yields-bonds-fed-html/"},
+    {"title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes - WSJ via Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/u-two-10-yield-spread-095000016.html"},
+    {"title": "코스피 5,131선 회복, 코스닥 3.71% 급등 - Businesskorea", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283684"},
+    {"title": "달러·원 환율 1322.3원…외인 7거래일 연속 매도에도 '하락'(종합) - 뉴스1", "url": "https://www.news1.kr/finance/market-exr/6386304"},
+    {"title": "Daily Precious Metals Market Report Dec 14, 2026 - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"},
+    {"title": "Gold Price Today: Gold Falls 1.53% on December 14, 2026 - Yahoo Finance", "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html"},
+    {"title": "Crude Oil Update: Prices Climb From Four-Month Lows as Money Managers Turn Net Short on WTI - The Private Banker", "url": "https://leprivatebanker.com/2026/12/14/crude-oil-update-prices-climb-from-four-month-lows-as-money-managers-turn-net-short-on-wti/"},
+    {"title": "Bitcoin Price Today (Dec. 14): BTC Near $48K, ETF Flows - Phemex", "url": "https://phemex.com/blogs/bitcoin-price-analysis-dec-14-2026-etf-flows"},
+    {"title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - The Motley Fool", "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/"},
+    {"title": "US Stocks Close Lower as AI and Chip Shares Lead Losses, With Nvidia Down 1.8% - Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/14/us-stocks-close-lower-ai-chip-losses"}
   ]
 }
