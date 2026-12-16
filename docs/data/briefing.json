@@ -1,58 +1,60 @@
 {
-  "generated_at": "2026-12-16T08:40:00+09:00",
-  "headline": "엔비디아 과매도 전환, 근원 PPI 상승에 1월 인상 베팅 유지",
+  "generated_at": "2026-12-17T08:40:00+09:00",
+  "headline": "반도체 급반등에 엔비디아 하락 추세 전환, 강달러에 금·비트코인 약세",
   "bullets": [
-    "이번 갱신에서 엔비디아 신호가 '하락 추세'에서 '과매도'로 바뀌었어요. 레이더 119.99달러(1일 −2.9%, 1개월 −26.2%)로 200일선보다 40% 아래, 역사상 하위 5% 이격이에요. 15일 엔비디아는 2025년 5월 이후 처음 120달러 아래로 내려왔고, 10월 고점 대비 시가총액이 절반가량 줄었어요.",
-    "미국 11월 생산자물가(PPI)는 전월 대비 0.1% 내렸지만 식품·에너지를 뺀 근원 PPI는 0.4% 올라 예상치(0.2%)를 웃돌았어요. CME 페드워치 기준 1월 0.25%p 추가 인상 확률은 85%로 유지됐고, 15일 뉴욕 증시는 다우가 786포인트 내리며 올해 상승분을 모두 반납했어요. 변동성지수(VIX)는 25선으로 올랐어요.",
-    "미 국채 10년물 금리는 4.8%대 중후반, 2년물은 4.7%대에서 움직였어요. 골드만삭스는 향후 12개월 미국 경기침체 확률을 15%에서 20%로 높였어요.",
-    "15일 코스피는 외국인이 3조1,283억 원을 순매도하며 2.36% 내린 5,010.04에 마감했어요(장중 4,899.99까지 하락). 외국인은 SK하이닉스와 삼성전자를 가장 많이 팔았어요. 원/달러 환율은 22.1원 오른 1,344.4원(오후 3시 30분 기준)이었어요.",
-    "브렌트유는 15일 장중 83달러대로 8월 초 이후 최저 수준까지 내렸고, WTI는 77달러 안팎이었어요. 국제에너지기구(IEA)가 2027년 공급 과잉을 하루 250만 배럴로 전망한 가운데 추세추종 펀드는 7월 이후 처음 순매도로 돌아섰어요."
+    "이번 갱신에서 엔비디아 신호가 '과매도'에서 '하락 추세'로 바뀌었어요. 레이더 122.93달러(1일 +3.1%, 1개월 −21.1%)로 반등하면서 200일선 대비 이격은 −38%로 줄었지만, 200일선 자체가 내려가고 12개월 모멘텀이 −12%라 하락 추세로 분류돼요.",
+    "16일 뉴욕 증시는 3대 지수가 12월 3일 이후 처음으로 함께 올랐어요. 마이크론이 애플과 85억 달러 규모 미국산 메모리 공급 계약 소식에 8% 가까이 올랐고, 트럼프 대통령이 시진핑 주석에게 대중 칩 수출 확대 의향을 밝혔다는 보도에 필라델피아 반도체지수가 7% 가까이 뛰었어요. 나스닥은 1.4%대, S&P 500은 1.1%대 올랐어요.",
+    "미국 11월 소매판매는 휘발유 가격 하락 영향으로 전월과 같아 예상에 부합했어요. CME 페드워치 기준 1월 0.25%p 인상 확률은 82.7%(일주일 전 74.1%)이고, 골드만삭스는 이번 인상 사이클의 마지막 인상 시점 전망을 3월에서 1월로 앞당겼어요. 10년물 국채 금리는 4.8%대 중후반에서 움직였어요.",
+    "달러지수는 장중 106.5대로 2025년 3월 이후 최고 수준까지 올랐어요. 원/달러 환율은 16일 5.6원 오른 1,350.0원(오후 3시 30분 기준)으로 이틀 새 27.7원 올랐고, 코스피는 외국인이 9,413억 원을 순매도했지만 0.59% 오른 5,039.69에 마감했어요.",
+    "브렌트유는 16일 아시아 시간 0.9% 오른 83.9달러, WTI는 76.6달러로 4개월 저점에서 반등했어요. 미국 원유 재고 예상 밖 감소가 지지했지만 2027년 공급 과잉 전망과 강달러가 상단을 눌렀어요."
   ],
   "assets": {
     "gold": {
-      "comment": "14일 2% 가까이 밀린 뒤 15일에는 국채 금리 하락에 1% 안팎 반등해 현물 기준 3,700달러 부근에서 거래됐어요. 달러지수는 106 부근으로 21개월 고점 근처예요. 레이더 3,732.10달러(1일 +1.2%, 1개월 −4.0%), 200일선보다 14% 아래로 역사상 하위 2% 이격인 과매도 구간이에요.",
-      "tone": "neutral"
+      "comment": "예상을 웃돈 근원 PPI 이후 1월 인상 베팅과 21개월 고점 부근 달러 강세에 16일 현물 기준 1.7% 안팎 내려 3,640~3,670달러대에서 거래됐어요. 레이더 3,660.20달러(1일 −2.1%, 1개월 −5.0%), 200일선보다 15% 아래로 역사상 하위 1% 이격인 과매도 구간이에요.",
+      "tone": "negative"
     },
     "btc": {
-      "comment": "연준의 매파 기조와 강달러 속에 15일 4만5천 달러 부근까지 내렸어요. 레이더 45,396.88달러(1일 −0.7%, 1개월 −30.5%), 200일선보다 35% 아래로 역사상 하위 4% 이격인 과매도 구간이에요.",
+      "comment": "강달러와 현물 ETF 4거래일 연속 순유출 속에 16일 장중 4만3천 달러 아래까지 밀렸고, 공포·탐욕 지수는 6으로 극단적 공포 구간이에요. 레이더 43,786.61달러(1일 −1.0%, 1개월 −32.5%), 200일선보다 37% 아래로 역사상 하위 3% 이격인 과매도 구간이에요.",
       "tone": "negative"
     },
     "spx": {
-      "comment": "예상보다 높은 근원 PPI가 1월 금리 인상 근거를 더한다는 해석에 15일 1% 넘게 내렸어요. 레이더 6,931.17(1일 −0.8%, 1주 −4.5%)은 장 마감 전 기준이며, 200일선이 오르는 흐름 속 조정인 눌림목(RSI 32)으로 분류돼요.",
-      "tone": "negative"
+      "comment": "반도체주 반등에 기술 업종이 오르며 16일 1.1%대 상승해 2주 가까운 하락 흐름을 멈췄어요. 레이더 6,975.72(1일 +1.2%, 1주 −3.9%)는 장 마감 전 기준이며, 200일선이 오르는 흐름 속 조정인 눌림목(RSI 36)으로 분류돼요.",
+      "tone": "positive"
     },
     "ndx": {
-      "comment": "엔비디아 약세에도 오라클이 시장 예상을 웃돈 실적으로 9%대 오르고 AMD·브로드컴이 상승해 S&P 500보다 낙폭이 작았어요. 레이더 25,909.32(1일 −0.2%, 1개월 −7.3%), 신호는 눌림목(RSI 40)이에요.",
-      "tone": "neutral"
+      "comment": "마이크론(+8%)·AMD(+9%)·퀄컴 등 반도체주가 크게 오르며 16일 나스닥 종합지수가 1.4%대 상승했어요. 레이더 26,255.43(1일 +2.0%, 1개월 −3.5%), 신호는 눌림목(RSI 44)이에요.",
+      "tone": "positive"
     },
     "kospi": {
-      "comment": "15일 외국인 대규모 순매도와 필라델피아 반도체지수 3%대 하락 여파로 2.36% 내렸지만 장 막판 5,000선을 지켰어요. 레이더는 14일 종가 5,131.24(1일 +1.3%) 기준으로, 200일선 근처에서 뚜렷한 신호가 없는 중립이에요.",
-      "tone": "negative"
+      "comment": "16일 장 초반 2% 넘게 밀려 5,000선을 내줬다가 전기·전자 업종 강세로 돌아서 0.59% 오른 5,039.69에 마감했어요. 외국인은 9,413억 원을 순매도했어요. 레이더는 15일 종가 5,010.04(1일 −2.4%) 기준으로 200일선보다 23% 아래, 역사상 하위 4% 이격인 과매도 구간이에요.",
+      "tone": "neutral"
     },
     "nvda": {
-      "comment": "미국 칩 수출 통제 불확실성과 AI 경쟁 심화 우려에 15일 3%대 내렸어요. 로이터는 엔비디아가 미국 수출 규정을 충족하는 제품을 포함해 일부 AI 칩의 중국 출하를 중단했다고 보도했어요. 레이더 119.99달러, 이번 갱신에서 과매도로 바뀌었고 1년 상승확률은 62%예요.",
-      "tone": "negative"
+      "comment": "트럼프 대통령의 대중 칩 수출 확대 의향 보도와 반도체 업종 반등에 16일 3%대 올랐지만, 올해 들어서는 35% 안팎 하락한 상태예요. 레이더 122.93달러, 이번 갱신에서 하락 추세로 바뀌었고 1년 상승확률은 62%예요.",
+      "tone": "neutral"
     },
     "samsung": {
-      "comment": "15일 외국인이 삼성전자를 7,728억 원어치 순매도해 SK하이닉스 다음으로 많이 팔았어요. 레이더는 14일 종가 175,500원(1일 −0.2%, 1개월 −14.8%) 기준으로 200일선보다 27% 아래, 역사상 하위 1% 이격인 과매도 구간이에요.",
+      "comment": "16일 장 초반 166,700원까지 내리며 시가총액이 1,000조 원 아래로 내려갔고, 외국인 매도는 9거래일째 이어졌어요. 레이더는 15일 종가 171,700원(1일 −2.2%, 1개월 −16.7%) 기준으로 200일선보다 28% 아래, 역사상 하위 1% 이격인 과매도 구간이에요.",
       "tone": "negative"
     }
   },
   "watch": [
-    "16일(현지) 미국 11월 소매판매",
-    "17일(현지) 영란은행·ECB 통화정책 결정, 같은 날 밤 일본은행 결정, 러트닉 상무장관 수출 통제 관련 증언",
-    "17일 마이크론 실적(장 마감 후), 18일 분기 옵션 동시 만기(쿼드러플 위칭)",
-    "1월 FOMC 추가 인상 여부를 가늠할 연준 인사 발언과 달러 강세 흐름"
+    "17일(현지) 마이크론 실적 발표(장 마감 후), 옵션 시장은 위아래 8%대 변동을 반영",
+    "17일(현지) 영란은행·ECB 통화정책 결정, 이어 일본은행 결정 — 세 곳 모두 인상 가능성이 거론됨",
+    "18일(현지) 분기 옵션 동시 만기(쿼드러플 위칭)",
+    "1월 FOMC 추가 인상 확률과 106대 달러지수, 원/달러 1,350원대 흐름"
   ],
   "sources": [
-    {"title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"},
-    {"title": "10-Year Treasury Yield Rises After Sticky Core PPI - Briefs", "url": "https://www.briefs.co/news/10-year-treasury-yield-edges-up-after-november-core-producer/"},
-    {"title": "Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"},
-    {"title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"},
-    {"title": "외국인 3조 매도에 코스피 2.36% 하락…5000선은 지켰다 - 파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612151606265065"},
-    {"title": "원·달러 환율, 22.1원 오른 1344.4원(오후 3시30분) - 아시아경제", "url": "https://view.asiae.co.kr/article/2026121515444987833"},
-    {"title": "Oil price today: Brent hits lowest since early August as surplus fears bite - Invezz", "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"},
-    {"title": "Gold Price Today, Dec 15, 2026: Spot Near $3,700 After PPI as Fed Hike Bets Hold - Eastern Herald", "url": "https://easternherald.com/market/gold-price-today-december-15-2026/"},
+    {"title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"},
+    {"title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal - Invezz", "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"},
+    {"title": "U.S. Stock Market Closes Higher for the First Time in Nearly Two Weeks - TipRanks", "url": "https://www.tipranks.com/news/u-s-stock-market-closes-higher-for-the-first-time-in-nearly-two-weeks"},
+    {"title": "US Stocks Inch Higher With Tech, Longer-Dated US Treasury Yields Up - GV Wire(Reuters)", "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/"},
+    {"title": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수 - 아시아경제", "url": "https://view.asiae.co.kr/article/2026121615475930670"},
+    {"title": "환율, 2거래일 만에 27.7원 올랐다…1350원대로 - 아시아경제", "url": "https://view.asiae.co.kr/article/2026121617393003106"},
+    {"title": "외국인 9거래일 연속 '팔자'…5000선 내준 코스피, 시총 1000조 밑돈 삼성전자 - 세계일보", "url": "https://www.segye.com/newsView/20261216505491"},
+    {"title": "Gold Slides 1.7% To $3,640 As Hot Core PPI Keeps Fed Hike Bets And The Dollar Firm - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/"},
+    {"title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market - Yahoo Finance(Decrypt)", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html"},
+    {"title": "Brent Crude Rises 0.9% After Four-Month Low - HDFC Sky", "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-16-2026-brent-rises-0-9percent-to-83-9-supply-glut-fears-cap-recovery"},
     {"title": "Fundies Cheat Sheet: Dec. 14 to 18, 2026 - Babypips.com", "url": "https://www.babypips.com/analysis/fundies-cheat-sheet-2026-12-14-boe-ecb-boj-us-ppi-retail-sales"}
   ]
 }
