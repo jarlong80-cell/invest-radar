@@ -1,62 +1,66 @@
 {
-  "generated_at": "2026-12-19T08:44:00+09:00",
-  "headline": "美 증시 사흘 연속 상승, 마이크론 6%대 하락에 반도체 랠리 주춤",
+  "generated_at": "2026-12-21T08:40:00+09:00",
+  "headline": "PCE 앞둔 성탄 주간, 외국인 수급·중동 유조선 공격에 주목",
   "bullets": [
-    "이번 갱신에서 신호가 바뀐 종목은 없어요(changes 비어 있음). S&P 500·나스닥 100은 눌림목, 금·비트코인·삼성전자는 과매도, 엔비디아는 하락 추세, KOSPI는 중립으로 분류돼요.",
-    "18일(현지) 뉴욕 증시는 S&P 500이 1.46% 오른 7,301.33, 나스닥 종합지수가 1.92% 오른 24,888.18, 다우가 1.23% 오른 49,574.63에 마감해 사흘 연속 올랐고, 주간으로는 S&P 500 +3.33%, 나스닥 +5.51%였어요. 마이크론은 다음 분기 가이던스가 일부 기대에 못 미치고 수출 통제·중국 약세 등을 수요 부담으로 언급하며 6.2% 내렸고, 필라델피아 반도체지수는 0.1% 오르는 데 그쳤어요.",
-    "연준은 이달 9일 기준금리를 4.00~4.25%로 올렸고, 시장은 내년 추가 인상을 반영하고 있어요. 미국 10년물 국채 금리는 4.98%, 2년물은 4.81%로 5%선 아래에 머물렀어요. 일본은행은 18일 기준금리를 1.25%에서 1.50%로 올려 1995년 이후 최고 수준이 됐어요(7대 2 결정).",
-    "이란의 유조선 공격이 이어지며 18일 브렌트유는 배럴당 90.01달러(주간 +6.2%), WTI는 81.25달러(주간 +5.3%)에 마감했어요. 서울 외환시장에서 원/달러 환율은 6.7원 내린 1,338.1원에 마감했어요.",
-    "코스피는 18일 마이크론 실적 여파와 외국인 11거래일 연속 순매도(약 2,900억 원대)로 0.06% 내린 5,150.48에 마감했어요. 기관은 4,200억 원대를 순매수했어요."
+    "이번 갱신에서 신호가 바뀐 종목은 없어요(changes 비어 있음). S&P 500·나스닥 100은 눌림목, 금·삼성전자는 과매도, 비트코인·엔비디아는 하락 추세, KOSPI는 중립으로 분류돼요. 주말이라 가격은 18일(금) 종가 기준이에요.",
+    "연준은 9일 기준금리를 4.00~4.25%로 올렸고, 시장은 내년 상반기 25bp씩 두 차례 추가 인상을 반영하며 첫 인상 시점으로 1월 27일 회의를 보고 있어요. 미국 10년물 국채 금리는 4.98% 안팎이에요. 23일 발표될 11월 근원 PCE 물가는 전년 대비 3.3% 상승이 예상돼요.",
+    "주말 사이 중동 해상 공격이 이어졌어요. 20일 이라크 바스라 인근에서 유조선이 드론에 맞아 원유 펌핑이 예방 차원에서 일시 중단됐고, 이란 혁명수비대는 호르무즈 해협 등에서 유조선 2척이 폭발했다고 주장했어요(독립 확인 안 됨). 직전 18일 브렌트유는 배럴당 90.01달러, WTI는 81.25달러로 주간 5%대 올랐어요.",
+    "코스피는 지난주 1.70% 올라 5,150.48에 마감했지만 외국인은 4~18일 11거래일 연속, 약 12조1천억 원을 순매도했고 이 중 72%가 SK하이닉스·삼성전자에 몰렸어요. 다만 일별 순매도 규모는 15일 2조8천억 원에서 18일 2,680억 원으로 줄었어요.",
+    "원/달러 환율은 지난주 역외 달러 강세와 EWY 배당 지급 등으로 16일 1,350.0원까지 올랐다가 수출업체 달러 매도에 상단이 막혔어요. 달러인덱스는 21개월 고점 부근이에요."
   ],
   "assets": {
     "gold": {
-      "comment": "연준의 추가 인상 기대와 일본은행 인상 속에 18일 현물 기준 1%대 하락해 3,650~3,670달러 선으로 밀리며 2주 연속 내렸어요. 레이더 3,672.30달러(1일 −1.7%, 1개월 −1.9%), 200일선보다 15% 아래로 역사상 하위 1% 이격인 과매도 구간이고 1·5·10년 상승확률은 61%·75%·83%예요.",
+      "comment": "연준 추가 인상 전망과 21개월 고점 부근 달러 강세로 지난주 16일 3,613달러까지 밀렸다가 소폭 반등하는 흐름이었어요. 레이더 3,677.90달러(1일 −1.5%, 1개월 −1.7%), 200일선보다 15% 아래로 역사상 하위 1% 이격인 과매도 구간이며 1·5·10년 상승확률은 60%·75%·83%예요.",
       "tone": "negative"
     },
     "btc": {
-      "comment": "18일 오전(미 동부) 4만4,442달러로 하루 전보다 2.6%, 한 달 전보다 31% 낮았고, 이후 장중 4만6천 달러 아래에서 움직였어요. 레이더 45,482.94달러(1일 +1.6%, 1개월 −27.8%), 200일선보다 34% 아래로 역사상 하위 4% 이격인 과매도 구간이며 1년 상승확률은 53%예요.",
-      "tone": "neutral"
+      "comment": "19일 4만3천 달러대에서 4만7천 달러대로 약 8% 반등했지만 20일 4만6천 달러대로 되밀렸고, 미국 현물 ETF는 14~18일 9억 달러 순유출, 공포·탐욕 지수는 13(극단적 공포)이에요. 레이더 46,860.03달러(1일 −0.4%, 1개월 −20.3%), 200일선보다 32% 아래이고 200일선도 내려가는 하락 추세로 분류되며 1·5·10년 상승확률은 53%·57%·60%예요.",
+      "tone": "negative"
     },
     "spx": {
-      "comment": "11개 업종이 모두 오르며 18일 1.46% 상승해 7,301.33에 마감했고, 3주 만에 주간 상승을 기록했어요. 레이더 7,300.60(1일 +1.4%, 1주 +3.3%)은 장 마감 전 기준이며, 200일선이 오르는 흐름 속 조정인 눌림목(RSI 52)으로 분류되고 1년 상승확률은 69%예요.",
+      "comment": "18일 1.46% 올라 7,301.33에 마감하며 주간 3.3% 상승했어요. 이번 주는 24일 조기 폐장, 25일 휴장으로 거래일이 짧고 23일 PCE가 변수예요. 레이더 7,301.33(1일 +1.5%, 1주 +3.3%)은 200일선이 오르는 흐름 속 조정인 눌림목(RSI 52)이며 1·5·10년 상승확률은 69%·79%·85%예요.",
       "tone": "positive"
     },
     "ndx": {
-      "comment": "마이크론 하락에도 마이크로소프트·애플 등이 받치며 나스닥 종합지수가 18일 1.92% 올라 12월 수익률이 플러스로 돌아섰어요. 레이더 27,777.42(1일 +1.4%, 1주 +5.6%), 신호는 눌림목(RSI 56)이고 1년 상승확률은 74%예요.",
+      "comment": "지난주 나스닥 종합지수는 5.51%, 필라델피아 반도체지수는 11.20% 올랐어요. 레이더 27,826.76(1일 +1.5%, 1주 +5.8%)은 눌림목(RSI 56)으로 분류되며 1·5·10년 상승확률은 74%·82%·88%예요.",
       "tone": "positive"
     },
     "kospi": {
-      "comment": "18일 장중 5,236선까지 올랐다가 외국인 매도에 밀려 0.06% 내린 5,150.48에 마감했어요. 외국인은 이달 4일부터 11거래일 연속 순매도예요. 레이더는 17일 종가 5,153.66(1일 +2.3%) 기준으로 뚜렷한 추세·과열 신호가 없는 중립으로 분류되며 1년 상승확률은 59%예요.",
+      "comment": "지난주 1.70% 오른 5,150.48에 마감했지만 외국인 11거래일 연속 순매도가 부담이에요. NH투자증권은 이번 주 예상 범위를 4,800~5,800으로 제시했고, 21일 12월 1~20일 수출 지표가 나와요. 레이더는 뚜렷한 추세·과열 신호가 없는 중립이며 1·5·10년 상승확률은 58%·68%·75%예요.",
       "tone": "neutral"
     },
     "nvda": {
-      "comment": "18일 장 초반 하락을 딛고 2.5% 오른 141.22달러에 마감했어요. 다만 젠슨 황 CEO 복귀 결정 시점을 둘러싼 보도와 수출 통제 관련 조사는 계속되고 있어요. 레이더 139.46달러(1일 +1.2%, 1주 +9.4%), 200일선보다 30% 아래이고 200일선도 내려가고 있어 하락 추세로 분류되며 1년 상승확률은 61%예요.",
+      "comment": "17일 앤트로픽의 약 170억 달러 칩 구매 협상 보도(회사 미확인)로 11.8% 급등한 뒤 18일 2.5% 올라 141.22달러에 마감했어요. 반면 17일 러트닉 상무장관 청문회에서 중국 밀반출 의혹 공방이 이어졌고, 10-Q에는 내부통제 중대한 취약점이 공시돼 있어요. 레이더 141.22달러(1일 +2.5%, 1주 +10.7%), 200일선보다 29% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 62%·67%·72%예요.",
       "tone": "neutral"
     },
     "samsung": {
-      "comment": "마이크론 실적 발표 뒤 18일 0.50% 내린 178,100원에 마감했고, SK하이닉스는 0.08% 올랐어요. 레이더는 17일 종가 179,000원(1일 +2.9%, 1개월 −5.9%) 기준으로 200일선보다 25% 아래, 역사상 하위 2% 이격인 과매도 구간이며 1년 상승확률은 57%예요.",
-      "tone": "neutral"
+      "comment": "18일 0.50% 내린 178,100원에 마감했고, 14~18일 외국인은 삼성전자를 2조4,213억 원 순매도했어요. 키움증권은 목표가를 29만→27만 원으로 낮췄고 DS투자증권은 53만 원을 유지하는 등 전망이 엇갈려요. 레이더 178,100원(1일 −0.5%, 1개월 −8.5%), 200일선보다 26% 아래로 역사상 하위 2% 이격인 과매도 구간이며 1·5·10년 상승확률은 56%·70%·76%예요.",
+      "tone": "negative"
     }
   },
   "watch": [
-    "23일(수, 미 동부 8:30) 미국 11월 PCE 물가·3분기 GDP 확정치·내구재 주문 — 연준 추가 인상 경로를 가늠할 지표",
-    "24일 미국 증시 조기 폐장(오후 1시), 25일 성탄절 휴장 — 거래량 감소 구간",
-    "중동 유조선 공격에 따른 유가 변동과 일본은행 인상 이후 엔화(달러/엔 161엔 안팎) 흐름",
-    "외국인 연속 순매도가 이어지는 코스피 수급과 메모리 업황(마이크론 낸드 약세 언급)"
+    "21일(월) 한국 12월 1~20일 수출 지표 — 반도체 수출 흐름과 외국인 수급 복귀 여부",
+    "22일(화) 미국 콘퍼런스보드 소비자신뢰지수, 23일(수) 미국 11월 PCE 물가·3분기 GDP 확정치·내구재 주문 — 1월 27일 FOMC 인상 기대를 가늠할 지표",
+    "24일(목) 미국 증시 조기 폐장, 25일(금) 성탄절 휴장 — 거래량 감소 구간",
+    "바스라·호르무즈 등 중동 유조선 공격에 따른 유가 변동과 엔비디아 수출 통제·밀반출 조사 후속 보도"
   ],
   "sources": [
-    {"title": "Equities climb in broad rally but Micron warning weighs on semis - Reuters(WTAQ)", "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"},
-    {"title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week - The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"},
-    {"title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"},
-    {"title": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening - Babypips", "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"},
-    {"title": "Gold Slides 1.4% To $3,650 On Fed Hike Bets - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-18-2026/"},
-    {"title": "Current price of Bitcoin for Dec. 18, 2026 - Fortune", "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"},
+    {"title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week - Reuters(Kitco)", "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"},
+    {"title": "Week Ahead - Dec 21st - Trading Economics", "url": "https://tradingeconomics.com/articles/12182026183700.htm"},
+    {"title": "Week Ahead: Could the US PCE report fuel a last-minute Santa rally? - FXStreet", "url": "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934"},
+    {"title": "The Fed has won over the long end of the curve; growth is now the bigger risk - Connect CRE", "url": "https://www.connectcre.com/stories/the-fed-has-won-over-the-long-end-of-the-curve-growth-is-now-the-bigger-risk/"},
+    {"title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz - Euronews", "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"},
     {"title": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns - EnergyNow", "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"},
-    {"title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters(Yahoo Finance)", "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"},
-    {"title": "[마감 시황] 코스피, 美 마이크론 훈풍에도 외인 '팔자'에 사흘 만에 하락 5,150선 마감 - 비즈니스코리아", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284173"},
-    {"title": "마이크론에 꺾인 코스피, 사흘 만에 하락…외국인 11거래일째 '팔자' - 세계일보", "url": "https://www.segye.com/newsView/20261218512571"},
-    {"title": "外人 11거래일 연속 '셀 코리아' 12조 순매도 … 코스피, 마이크론 실망감에 약보합 - 뉴데일리", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850235.html"},
-    {"title": "Week in Focus: 21st-24th December 2026 - Newsquawk", "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"},
-    {"title": "Weekly Event Calendar: 12/21/2026 - 12/25/2026 - eOption", "url": "https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/"}
+    {"title": "[환율 전망] 역외 달러화 초강세에 1,350원대로 반등 - KB Think", "url": "https://kbthink.com/investment/fx/daily/261217.html"},
+    {"title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters(Khaleej Times)", "url": "https://www.khaleejtimes.com/business/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains"},
+    {"title": "Bitcoin slips to $46,522, Ether $1,556: crypto prices today, December 20, 2026 - The Company Chronicle", "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026"},
+    {"title": "Bitcoin, XRP, Solana, Ethereum and Hyperliquid prices on December 20, 2026 - Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/20/bitcoin-xrp-solana-ethereum-and-hyperliquid-prices-on-december-20-2026/"},
+    {"title": "Nvidia Stock (NVDA) Rises 11.8% on Reports of Anthropic Deal (Dec 17) - Gotrade", "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-18-2026/"},
+    {"title": "Breaking down Lutnick's claims during his congressional testimony on Nvidia chip scandal - CBS News", "url": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/"},
+    {"title": "[주간증시전망] 성탄절 앞둔 코스피…美 물가·외국인 반도체주 매매 주목 - 브릿지경제", "url": "https://www.viva100.com/article/20261219500267"},
+    {"title": "코스피 '산타랠리' 올까… 수출 실적에 주목 [주간 증시 전망] - 파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612201825345775"},
+    {"title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까 - 전자신문", "url": "https://www.etnews.com/20261220000108"},
+    {"title": "11일간 11조 팔아치운 외국인…내년 코스피 향방 가른다 - 한국경제TV", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200002"},
+    {"title": "\"18만전자 회복에 30년\" vs \"53만전자 간다\" … 극과 극 전망에 개미들 연말까지 혼란 - 뉴데일리", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050024.html"}
   ]
 }
