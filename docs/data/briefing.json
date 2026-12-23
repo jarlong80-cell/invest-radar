@@ -1,63 +1,105 @@
 {
-  "generated_at": "2026-12-23T08:40:00+09:00",
-  "headline": "美 AI칩 수출통제법 의회 통과에 반도체 급락, 유가는 93달러대로 급등",
+  "generated_at": "2026-12-24T08:40:00+09:00",
+  "headline": "근원 PCE 3년 만의 고점에도 반도체 반등, 나스닥 100은 중립 전환",
   "bullets": [
-    "이번 갱신에서 신호가 바뀐 종목은 없어요(changes 비어 있음). 금·비트코인·삼성전자는 과매도, S&P 500·나스닥 100은 눌림목, KOSPI는 중립, 엔비디아는 하락 추세로 분류돼요. 미국 자산은 23일 05:00(한국 시간) 기준 값이고, KOSPI·삼성전자는 21일 종가라 22일 하락분은 아직 반영되지 않았어요.",
-    "미 하원이 대중국 첨단 AI칩·장비 수출통제 강화 법안을 331대 0으로 통과시켜 상·하원을 모두 넘었고 트럼프 대통령 서명을 남겨 두고 있어요. 22일 필라델피아 반도체지수는 4.6% 내렸고 엔비디아는 4.6%, 마벨은 9%대 하락했어요. S&P 500(−0.4%)과 나스닥 종합(−1.1%)은 4거래일 연속 상승을 멈췄어요.",
-    "같은 날 코스피는 2.21% 내린 5,173.41로 마감했어요. 외국인이 1조 1천억 원대를 순매도해 13거래일 연속 매도했고 개인이 1조 원 남짓 순매수했어요. 원/달러 환율은 6.9원 오른 1,339.3원으로 나흘 만에 반등했어요.",
-    "호르무즈 해협과 이라크·UAE 인근에서 유조선 공격이 이어지면서 브렌트유는 3.6% 오른 배럴당 93.90달러, WTI는 3.3% 오른 84.34달러에 마감했어요. 브렌트는 5거래일 연속 올라 12월 2일 이후 가장 높은 수준이에요.",
-    "미국 10년물 국채 금리는 5.01% 안팎으로 약 2주 만의 고점 부근이고, CME 페드워치 기준 1월 FOMC 인상 확률은 85%로 반영돼 있어요. 연준은 12월 9일 기준금리를 4.00~4.25%로 올렸어요."
+    "이번 갱신에서 나스닥 100 신호가 눌림목에서 중립으로 바뀌었어요(레이더 27,760.56, 1주 +5.7%, 200일선 근처). 그 밖에 금·삼성전자는 과매도, 비트코인·엔비디아는 하락 추세, S&P 500은 눌림목, KOSPI는 중립이에요. 미국 자산은 24일 04:57(한국 시간) 장중 갱신값이라 23일 종가와 다를 수 있고, KOSPI는 21일·삼성전자는 22일 종가 기준이에요.",
+    "23일 발표된 미국 11월 PCE 물가는 전년 대비 3.8%(예상 3.7%), 근원 PCE는 3.4%로 3년 만의 고점이었고, 3분기 GDP 확정치는 연율 4.3%로 예상과 같았어요. CME 페드워치 기준 1월 FOMC 0.25%p 인상 확률은 85%, 미국 10년물 국채 금리는 5.03%예요.",
+    "물가 부담에도 23일 뉴욕 증시는 반도체 반등에 S&P 500이 0.82% 오른 7,378.44, 나스닥 종합이 1.14% 올랐고 다우는 50,000선 위에서 마감했어요. 트럼프 대통령은 대중국 AI칩 수출통제 강화 법안에 대해 무역전쟁을 부를 수 있다며 서명을 주저하는 입장을 밝혔고, 장 마감 뒤에는 미·중 무역 휴전을 2027년 7월 10일까지 연장한다는 발표가 나왔어요.",
+    "같은 날 코스피는 기관 1조 원대 순매수와 외국인의 14거래일 만의 순매수 전환으로 0.97% 오른 5,223.44에 마감했어요. 원/달러 환율은 0.4원 내린 1,338.9원이었어요.",
+    "이라크 바스라 앞바다에서 유조선 3척이 드론 공격을 받았지만, 트럼프 대통령이 당장 이란 공격 계획은 없다고 말하고 미국 원유 재고가 늘면서 브렌트유는 3.5% 내린 배럴당 90.65달러, WTI는 3.6% 내린 81.29달러에 마감했어요."
   ],
   "assets": {
     "gold": {
-      "comment": "추가 금리 인상 기대와 21개월 고점 부근의 달러 강세 속에 22일 현물 금이 3,600달러 아래로 내려가 약 3주 만의 저점을 기록했고, 올해 하락률은 16%를 넘어 2013년 이후 최대 연간 낙폭이 될 흐름이에요. 레이더 3,612.00달러(1일 −0.7%, 1개월 +2.7%), 200일선보다 16% 아래로 역사상 하위 1% 이격인 과매도 구간이며 1·5·10년 상승확률은 62%·76%·84%예요.",
+      "comment": "근원 PCE가 3.4%로 높게 나오며 추가 금리 인상 가능성이 유지된 가운데 23일 현물 금은 3,600달러 안팎에서 보합권 등락했어요. 레이더 3,623.10달러(1일 +0.4%, 1개월 −0.8%), 200일선보다 16% 아래로 역사상 하위 1% 이격인 과매도 구간이며 1·5·10년 상승확률은 61%·75%·84%예요.",
       "tone": "negative"
     },
     "btc": {
-      "comment": "22일 4만 5천 달러 안팎에서 등락했고 공포·탐욕 지수는 12로 '극단적 공포' 구간이에요. 21일 미국 현물 ETF는 1억 1천만 달러대 순유출(잠정)이었어요. 레이더 45,400.30달러(1일 +0.9%, 1개월 −25.8%), 200일선보다 34% 아래로 역사상 하위 4% 이격인 과매도 구간이며 1·5·10년 상승확률은 53%·56%·60%예요.",
+      "comment": "22일 저녁 4만 9천 달러를 잠시 넘었다가 23일 4만 7천 달러 부근으로 밀렸어요. 1월 금리 인상 기대가 커졌고, 22일 미국 현물 ETF는 7,740만 달러 순유출로 12월 누적 유출이 약 20억 달러예요. 레이더 47,059.64달러(1일 −1.9%, 1주 +7.0%)는 200일선 아래 31%이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 54%·57%·60%예요.",
       "tone": "negative"
     },
     "spx": {
-      "comment": "반도체 약세로 기술 업종이 2.1% 내리며 22일 0.4% 하락해 4거래일 연속 상승이 끝났지만, 에너지 등 다른 업종은 대체로 올랐어요. 레이더 7,303.99(1일 −0.6%, 1주 +6.0%)는 200일선이 오르는 흐름 속 조정인 눌림목(RSI 52)이며 1·5·10년 상승확률은 69%·80%·86%예요.",
-      "tone": "neutral"
+      "comment": "뜨거운 PCE 물가에도 반도체 반등에 힘입어 23일 0.82% 오른 7,378.44에 마감했어요. 레이더 7,359.44(장중 갱신, 1일 +0.1%, 1주 +5.5%)는 200일선이 오르는 흐름 속 조정인 눌림목(RSI 54)이며 1·5·10년 상승확률은 69%·80%·85%예요.",
+      "tone": "positive"
     },
     "ndx": {
-      "comment": "AI칩 수출통제 법안 여파로 엔비디아·마벨 등 반도체주가 급락하며 22일 나스닥 종합이 1.1% 내렸어요. 레이더 27,442.92(1일 −1.6%, 1주 +6.7%)는 200일선이 오르는 흐름 속 조정인 눌림목(RSI 53)이며 1·5·10년 상승확률은 74%·82%·88%예요.",
-      "tone": "negative"
+      "comment": "전날 급락했던 엔비디아 등 반도체주가 반등하며 23일 나스닥 종합이 1.14% 올랐어요. 레이더 27,760.56(장중 갱신, 1주 +5.7%)은 이번에 눌림목에서 중립으로 바뀌었고(200일선 근처, RSI 55) 1·5·10년 상승확률은 74%·82%·87%예요.",
+      "tone": "positive"
     },
     "kospi": {
-      "comment": "22일 미국 수출통제 법안 우려와 외국인 1조 1천억 원대 순매도로 2.21% 내린 5,173.41에 마감했고, 코스닥도 2%대 하락했어요. 레이더 5,290.34(21일 종가, 22일 하락분 미반영)는 뚜렷한 추세·과열 신호가 없는 중립이며 1·5·10년 상승확률은 58%·68%·75%예요.",
-      "tone": "negative"
+      "comment": "23일 기관 1조 원대 순매수와 외국인 14거래일 만의 순매수 전환으로 0.97% 오른 5,223.44에 마감했고, 코스닥은 0.50% 내렸어요. 레이더 5,290.34(21일 종가, 22·23일 미반영)는 뚜렷한 추세·과열 신호가 없는 중립이며 1·5·10년 상승확률은 58%·68%·74%예요.",
+      "tone": "neutral"
     },
     "nvda": {
-      "comment": "대중국 첨단 AI칩 수출통제 강화 법안이 의회를 통과하면서 22일 4%대 하락했어요. 대통령 서명 여부가 다음 변수예요. 레이더 135.16달러(1일 −4.4%, 1주 +13.4%), 200일선보다 32% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 62%·66%·71%예요.",
-      "tone": "negative"
+      "comment": "23일 4.36% 올라 전날 낙폭 대부분을 되찾았어요. 스페이스X의 2,500억 달러 규모 AI칩 주문 보도와 트럼프 대통령의 수출통제 법안 서명 유보 발언이 배경으로 꼽혔어요. 레이더 139.56달러(장중 갱신, 1주 +13.2%)는 200일선보다 30% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 62%·67%·72%예요.",
+      "tone": "positive"
     },
     "samsung": {
-      "comment": "미 수출통제 법안 통과 여파로 22일 3.61% 내린 178,900원에 마감했고, 외국인이 삼성전자를 4천억 원대 순매도했어요. SK하이닉스도 5.21% 내렸어요. 레이더 185,600원(21일 종가, 1일 +4.2%, 1개월 +1.4%), 200일선보다 22% 아래로 역사상 하위 2% 이격인 과매도 구간이며 1·5·10년 상승확률은 56%·69%·76%예요.",
-      "tone": "negative"
+      "comment": "22일 급락 뒤 23일 1.06% 오른 18만 800원에 마감했고, SK하이닉스는 0.42% 내렸어요. 레이더 178,900원(22일 종가, 1일 −3.6%, 1주 +4.2%)은 200일선보다 25% 아래로 역사상 하위 2% 이격인 과매도 구간이며 1·5·10년 상승확률은 57%·69%·76%예요.",
+      "tone": "neutral"
     }
   },
   "watch": [
-    "23일(수) 22:30(한국 시간) 미국 11월 PCE 물가와 3분기 GDP 확정치 — 근원 PCE 전년비 3.4% 예상, 1월 FOMC 인상 기대(85%)를 가늠할 지표",
-    "트럼프 대통령의 대중국 AI칩 수출통제 강화 법안 서명 여부 — 엔비디아·삼성전자·SK하이닉스 영향",
-    "25일(금) 성탄절 미국 증시 휴장 — 거래일이 짧은 주간",
-    "호르무즈 해협 일대 유조선 공격에 따른 유가 변동과 외국인 코스피 순매도(13거래일째) 지속 여부"
+    "트럼프 대통령의 대중국 AI칩 수출통제 강화 법안 서명 여부와 중국의 희토류 수출 제한 검토 — 엔비디아·삼성전자·SK하이닉스 영향",
+    "1월 FOMC 인상 확률(CME 페드워치 85%)과 5%를 넘는 미국 10년물 금리 흐름",
+    "25일(금) 성탄절 미국 증시 휴장 — 연말 거래량이 얇은 구간",
+    "이라크·호르무즈 해협 일대 유조선 공격과 미국·이란 긴장에 따른 유가 변동"
   ],
   "sources": [
-    {"title": "Stock Market Today, December 22, 2026: Chip Export Curbs and Nvidia Downgrade End Wall Street's Winning Streak - Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
-    {"title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"},
-    {"title": "Tech stocks fall and help break Wall Street's 4-day winning streak - The Blade(AP)", "url": "https://www.toledoblade.com/business/stock-market/2026/12/22/tech-stocks-fall-help-break-wall-streets-4-day-winning-streak/stories/20261222096"},
-    {"title": "[마감시황] 코스피 2.21% 급락, 5173.41 마감…美 반도체 수출통제법 여파 - 폴리뉴스", "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751439"},
-    {"title": "코스피, 美반도체 규제·외인 1.1조 투매에 5200선 붕괴 … 코스닥도 2%대 급락 - 뉴데일리", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250295.html"},
-    {"title": "美 반도체 규제 여파…삼성전자 3%·SK하이닉스 5%대 급락 - 산경투데이", "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64998"},
-    {"title": "[환율마감] 원·달러 나흘만 반등, 커스터디 매수세 - 이투데이", "url": "https://www.etoday.co.kr/news/view/2664129"},
-    {"title": "Oil Surges as Tanker Attacks Intensify - Rigzone(Bloomberg)", "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"},
-    {"title": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"},
-    {"title": "Gold hits near three-week low as US rate hike bets weigh - Business Recorder(Reuters)", "url": "https://www.brecorder.com/news/40454767/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh"},
-    {"title": "Spot Gold Falls Below $3,600 as Rate Hike Bets Weigh Ahead of PCE - FXBrokerTrust", "url": "https://www.fxbrokertrust.com/insights/spot-gold-falls-below-3600-as-rate-hike-bets-weigh-ahead-of-pce"},
-    {"title": "Bitcoin holds above $45,000 as volume rises and extreme fear persists - TokenPost", "url": "https://www.tokenpost.com/news/investing/80390"},
-    {"title": "Bitcoin Price Today, December 22, 2026: BTC Trades Near $45,525 as ETF Outflows Resume - Aktualita", "url": "https://aktualita.co/en/money/bitcoin-price-december-22-2026"},
-    {"title": "Stock Market Today, Dec. 21: Holiday-Shortened Week Kicks Off With PCE Data Ahead - TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"}
+    {
+      "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000 - The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+    },
+    {
+      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    },
+    {
+      "title": "S&P 500 rises on Wall Street as investors shrug off three-year high in core inflation - DimSum Daily",
+      "url": "https://www.dimsumdaily.hk/sp-500-rises-on-wall-street-as-investors-shrug-off-three-year-high-in-core-inflation/"
+    },
+    {
+      "title": "Bitcoin Trades Near $47K as January Fed Rate Hike Odds Rise - Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
+    },
+    {
+      "title": "Bitcoin ETF Outflows Reach $77.38 Million as Price Holds Near $47,000 - TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/81147"
+    },
+    {
+      "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
+      "url": "https://kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises"
+    },
+    {
+      "title": "Gold Holds $3,600 As Core PCE Climbs To 3.4% - USAGOLD",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
+    },
+    {
+      "title": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq - Global Oil Shock",
+      "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+    },
+    {
+      "title": "Three tankers hit off Basra, yet Brent drops 3% and erases Tuesday's jump - The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/three-tankers-hit-off-basra-oil-falls-december-23-2026"
+    },
+    {
+      "title": "[마감시황] 코스피, 기관 1조원 '사자'에 0.97% 상승...5200선 회복 - 뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261223001054"
+    },
+    {
+      "title": "[마감시황] 코스피, 0.95% 상승…외국인, 14거래일 만에 매수로 복귀 - 아주경제",
+      "url": "https://ajunews.com/view/20261223154832999"
+    },
+    {
+      "title": "\"삼성전자 웃었다\"...반도체 수출통제 우려 속 코스피 상승 마감 - 국제뉴스",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791241"
+    },
+    {
+      "title": "코스피 0.97% 오른 5,223.44 마감…외국인 14일 만에 순매수 - 해치저널",
+      "url": "https://hcjournal.com/kospi-close-20261223/"
+    },
+    {
+      "title": "Stock Market Today, Dec. 21: Holiday-Shortened Week Kicks Off With PCE Data Ahead - TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+    }
   ]
 }
