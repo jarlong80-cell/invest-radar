@@ -1,65 +1,41 @@
 {
-  "generated_at": "2026-12-25T08:50:00+09:00",
-  "headline": "미·중 무역휴전 연장에 성탄 전야 미국·한국 증시 동반 상승",
+  "generated_at": "2026-12-26T08:50:00+09:00",
+  "headline": "성탄절 옵션 만기 속 비트코인 5만 달러 돌파 후 반납, 다음 주 의사록 주목",
   "bullets": [
-    "이번 갱신에서 바뀐 신호는 없어요. 금·삼성전자는 과매도, 비트코인·엔비디아는 하락 추세, S&P 500은 상승 추세, 나스닥 100·KOSPI는 중립으로 분류돼요. 미국 자산은 24일 조기 마감 종가가 반영됐고, KOSPI(5,223.44)와 삼성전자(180,800원)는 23일 종가 기준이라 24일 상승분은 아직 반영되지 않았어요.",
-    "24일(현지 시간) 뉴욕 증시는 오후 1시 조기 마감한 가운데 미·중 무역휴전 6개월 연장 소식에 S&P 500이 0.71% 오른 7,430.93, 다우가 0.86% 오른 50,539.15, 나스닥 종합이 0.63% 올랐어요. 거래량은 20일 평균의 절반 수준이었고, 산타랠리 집계 기간(24일~1월 5일)이 시작됐어요.",
-    "근원 PCE가 3년 만의 고점(3.4%)을 기록한 뒤 CME 페드워치 기준 1월 FOMC 0.25%p 인상 확률은 약 85%, 미국 10년물 국채 금리는 5.03% 부근이에요.",
-    "코스피는 24일 장 초반 5,293.32까지 올랐다가 상승폭을 줄여 0.44% 오른 5,246.43에 마감했어요. 기관이 1조 원대 순매수했지만 외국인은 하루 만에 순매도로 돌아섰고, 원/달러 환율은 3.5원 내린 1,335.4원이었어요. 국내 증시는 25일 휴장해요.",
-    "오만 소하르 앞바다에서 유조선 피격이 이어졌지만 트럼프 대통령이 당장 이란에 대한 군사 행동 계획은 없다고 밝히며 브렌트유(2월물)는 0.17% 오른 배럴당 90.80달러, WTI는 0.44% 내린 80.93달러에 마감했어요."
+    "이번 갱신에서 바뀐 신호는 없어요. 금·삼성전자는 과매도, 비트코인·엔비디아는 하락 추세, S&P 500은 상승 추세, 나스닥 100·KOSPI는 중립으로 분류돼요. 미국 증시와 국내 증시가 25일 모두 휴장해 비트코인을 빼면 24일 종가가 그대로 반영돼 있어요.",
+    "비트코인은 25일 오전(미 동부 시간) 약 96억 달러 규모 데리비트 옵션 만기를 앞두고 바이낸스에서 5만 달러를 넘어 한때 약 50,600달러까지 올랐지만, 만기 정산가는 49,697달러였고 이후 4만 9천 달러대로 되돌아왔어요. 미국 현물 ETF에는 24일 2억 8,170만 달러가 순유입돼 12월 8일 이후 최대였어요.",
+    "근원 PCE(11월, 전년 대비 3.4%)가 2023년 11월 이후 최고를 기록한 뒤 CME 페드워치 기준 1월 FOMC 0.25%p 인상 확률은 약 85%이고, 미국 10년물 국채 금리는 5% 부근을 유지하고 있어요.",
+    "코스피는 24일 기관이 1조 5천억 원대 순매수했지만 외국인이 4천억 원가량 팔아 5,300선 앞에서 멈추며 0.44% 오른 5,246.43에 마감했어요. 원/달러 환율은 3.5원 내린 1,335.4원이었어요. 국내 증시는 27일까지 쉬고 28일이 연말 배당을 받기 위한 마지막 매수일, 29일이 배당락일이에요.",
+    "브렌트유는 오만 앞바다 유조선 피격이 이어지는 가운데 24일 배럴당 90.80달러로 소폭 올랐어요. 22일에는 이라크 해역 유조선 공격과 후티의 사우디 수출 터미널 공격으로 한 주 새 약 10달러 오른 94달러를 찍기도 했어요."
   ],
   "assets": {
-    "gold": {
-      "comment": "달러 약세에 24일 현물 금이 3,640달러대로 0.3% 안팎 올랐지만, 1월 금리 인상 기대와 5%대 국채 금리가 부담으로 꼽혀요. 레이더 3,646.70달러(1일 +0.8%, 1개월 +2.4%)는 200일선보다 15% 아래로 역사상 하위 1% 이격인 과매도 구간이며 1·5·10년 상승확률은 61%·75%·84%예요.",
-      "tone": "neutral"
-    },
-    "btc": {
-      "comment": "24일 3% 넘게 올라 4만 8천 달러대를 회복했고, 미국 현물 ETF는 23일 1,980만 달러 순유입으로 사흘 만에 유입 전환했어요. 25일 데리비트에서 약 100억 달러 규모 옵션 만기가 예정돼 있어요. 레이더 48,322.99달러(1일 +2.8%, 1주 +7.9%)는 200일선보다 29% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 53%·56%·59%예요.",
-      "tone": "positive"
-    },
-    "spx": {
-      "comment": "무역휴전 연장과 대형 기술주 강세로 24일 0.71% 오른 7,430.93에 마감해 11월 13일 이후 최고 종가를 기록했어요. 레이더 7,430.93(1일 +0.7%, 1주 +3.3%)은 200일선보다 1% 위에서 추세가 이어지는 상승 추세로 분류되며 1·5·10년 상승확률은 70%·79%·85%예요.",
-      "tone": "positive"
-    },
-    "ndx": {
-      "comment": "메타·알파벳 등 커뮤니케이션 서비스주가 1.2% 오르며 나스닥 종합은 0.63% 올라 2주 연속 주간 상승했어요. 레이더 28,003.51(1일 +0.5%, 1주 +2.2%)은 200일선 근처에서 뚜렷한 추세·과열 신호가 없는 중립이며 1·5·10년 상승확률은 73%·82%·87%예요.",
-      "tone": "positive"
-    },
-    "kospi": {
-      "comment": "24일 무역휴전 연장과 반도체 반등에 0.44% 오른 5,246.43에 마감했지만 외국인 순매도와 얇은 거래대금(약 10조 원)으로 5,300선 문턱에서 밀렸어요. 레이더 5,223.44(23일 종가, 24일 미반영)는 중립이며 1·5·10년 상승확률은 58%·69%·74%예요.",
-      "tone": "neutral"
-    },
-    "nvda": {
-      "comment": "스페이스X가 2027년 약 2,500억 달러어치 AI칩을 살 수 있다는 뉴욕타임스 보도(양사 미확인) 속에 24일 0.72% 올랐어요. 한편 의회를 통과한 대중국 첨단칩 수출통제 강화 법안은 여전히 변수예요. 레이더 141.83달러(1일 +0.7%, 1주 +2.9%)는 200일선보다 28% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 62%·67%·72%예요.",
-      "tone": "neutral"
-    },
-    "samsung": {
-      "comment": "24일 1.60% 오른 18만 3,700원에 마감했고 SK하이닉스는 0.08% 올랐어요. 레이더 180,800원(23일 종가, 1일 +1.1%, 1주 +3.9%)은 200일선보다 24% 아래로 역사상 하위 2% 이격인 과매도 구간이며 1·5·10년 상승확률은 56%·70%·77%예요.",
-      "tone": "positive"
-    }
+    "gold": {"comment": "24일 현물 금은 0.3% 오른 3,635.80달러였지만 선물 기준으로는 3주 연속 주간 하락했고 1년 전보다 19% 낮아요. 1월 금리 인상 기대와 5%대 국채 금리가 부담으로 꼽혀요. 레이더 3,646.70달러(1일 +0.8%, 1주 −2.4%)는 200일선보다 15% 아래, 역사상 하위 1% 이격인 과매도 구간이며 1·5·10년 상승확률은 61%·75%·83%예요.", "tone": "neutral"},
+    "btc": {"comment": "성탄절 옵션 만기 전후로 5만 달러를 잠시 넘었다가 4만 9천 달러대로 내려왔어요. 24일 현물 ETF 순유입이 전환 신호로 거론되지만 연휴 얇은 거래 속 숏 청산이라는 해석도 함께 나와요. 레이더 49,449.10달러(1일 +0.5%, 1주 +8.2%, 1개월 −18.1%)는 200일선보다 28% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 54%·56%·60%예요.", "tone": "neutral"},
+    "spx": {"comment": "미·중 무역휴전 7월 10일까지 연장 소식에 24일 0.71% 오른 7,430.93에 마감했고, 25일은 휴장했어요. 레이더 7,430.93(1일 +0.7%, 1주 +3.3%)은 200일선보다 1% 위에서 추세가 이어지는 상승 추세이며 1·5·10년 상승확률은 70%·79%·85%예요.", "tone": "positive"},
+    "ndx": {"comment": "24일 나스닥 종합이 0.63% 올랐고 25일은 휴장했어요. 레이더 28,003.51(1일 +0.5%, 1주 +2.2%, 1개월 +6.8%)은 200일선 근처에서 뚜렷한 추세·과열 신호가 없는 중립이며 1·5·10년 상승확률은 74%·82%·87%예요.", "tone": "neutral"},
+    "kospi": {"comment": "24일 장중 5,297.60까지 올랐다가 0.44% 오른 5,246.43에 마감했어요. 12월 들어 외국인 매도가 이어지는 가운데 28일 배당 기준 매수 마감과 29일 배당락을 앞두고 있어요. 레이더 5,246.43(1일 +0.4%, 1주 +1.8%)은 중립이며 1·5·10년 상승확률은 58%·68%·74%예요.", "tone": "neutral"},
+    "nvda": {"comment": "24일 0.72% 오른 141.83달러로 마감했어요. 미 하원을 통과한 대중국 첨단칩·장비 수출통제 법안과, S&P의 지배구조 평가 하향(중립→다소 부정적)이 부담 요인으로 남아 있어요. 레이더(1일 +0.7%, 1개월 −8.6%)는 200일선보다 28% 아래이고 200일선도 내려가는 하락 추세이며 1·5·10년 상승확률은 61%·67%·72%예요.", "tone": "neutral"},
+    "samsung": {"comment": "24일 1.60% 오른 18만 3,700원에 마감했어요. 연말 배당 기준일은 31일이며 하나증권은 예상 배당수익률을 3.2%로 봤어요. 레이더 183,700원(1일 +1.6%, 1주 +2.6%)은 200일선보다 23% 아래, 역사상 하위 2% 이격인 과매도 구간이며 1·5·10년 상승확률은 56%·69%·76%예요.", "tone": "positive"}
   },
   "watch": [
-    "30일(수) 미국 FOMC 12월 회의 의사록 공개 — 1월 인상 확률(약 85%) 변화 여부",
+    "28일(월) 국내 연말 배당 마지막 매수일, 29일(화) 배당락 — 과거 고배당주는 배당락 이후 지수 대비 약세를 보인 사례가 있어요",
+    "30일(수) 오후 2시(미 동부) FOMC 12월 회의 의사록 공개 — 1월 인상 확률(약 85%) 변화 여부",
     "31일(목) 미국 주간 신규 실업수당 청구, 1월 1일(금) 미국 증시 신정 휴장",
-    "25일 약 100억 달러 규모 비트코인 옵션 만기와 연말 얇은 거래량",
-    "대중국 AI칩 수출통제 법안 서명 여부와 중국 대응, 오만·호르무즈 일대 유조선 공격에 따른 유가 변동"
+    "중동 해역 유조선 공격에 따른 유가 변동과 대중국 AI칩 수출통제 법안 진행 상황"
   ],
   "sources": [
-    {"title": "Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15 - GSM Global News", "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"},
-    {"title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"},
-    {"title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment - N Globe", "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"},
-    {"title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"},
-    {"title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading - Kitco", "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"},
-    {"title": "Gold Rebounds To $3,646 As Silver Climbs 1.4%; Platinum Jumps 3% Despite Fed Hike Bets - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"},
-    {"title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco", "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"},
-    {"title": "Forecasting the upcoming week: Nothing but the FOMC Minutes - FXStreet", "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-nothing-but-the-fomc-minutes-202612241458"},
-    {"title": "Bitcoin price rebounds to $48,650 as Christmas puts $50,000 back in play - crypto.news", "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"},
-    {"title": "Bitcoin Climbs to $48,257 on Cheaper Oil and AI Stock Gains While Hotter Inflation Tests Holiday Rally - TipRanks", "url": "https://www.tipranks.com/news/bitcoin-climbs-to-48257-on-cheaper-oil-and-ai-stock-gains-while-hotter-inflation-tests-holiday-rally"},
-    {"title": "Oil barely moves as tankers are hit off Oman. US crude is still up 40% in 2026 - The Company Chronicle", "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"},
+    {"title": "Bitcoin Briefly Tops $50,000 Before the Year's Biggest Options Expiry - FinancialMarkets", "url": "https://www.financialmarkets.com/article/bitcoin-briefly-tops-50000-before-the-years-biggest-options-expiry"},
+    {"title": "Deribit Options Worth Nearly $11 Billion Expire as Bitcoin Nears $50,000 - TokenPost", "url": "https://www.tokenpost.com/news/investing/82160"},
+    {"title": "Bitcoin Price Tests $50,000 After $9bn Christmas Options Expiry - FX Leaders", "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"},
+    {"title": "Bitcoin Reclaims $50,000 Alongside Year-End Options Expiry - Coin Insider", "url": "https://www.coininsider.org/news/bitcoin-50000-christmas-options-expiry/"},
+    {"title": "Treasury Yields Hold Above 5% as Gold Slips Under $3,600 (week ending 12.25.26) - GSI Exchange", "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/"},
+    {"title": "Gold rises on Christmas Eve but sits 19% below a year ago. Silver is down 40% - The Company Chronicle", "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"},
+    {"title": "기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차 - 서플(머니투데이)", "url": "https://supple.kr/news/cmy18rs9p1rftz2y9qvmthndx"},
+    {"title": "성탄절 이후 배당주 쇼핑…연말부터 내년 초까지 알짜 종목은 - 뉴스핌", "url": "https://www.newspim.com/news/view/20261223001347"},
+    {"title": "[환율 전망] 약해진 투자심리, 환율 1,330원대 등락 지속 - KB Think", "url": "https://kbthink.com/investment/fx/daily/261223.html"},
+    {"title": "Brent Surges to $94 in Pre-Christmas Rally - OilPrice.com", "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"},
     {"title": "Brent Crude Price: $90.80 Close as Tanker Is Hit Off Oman - Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"},
-    {"title": "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승 - 비즈니스워치", "url": "https://news.bizwatch.co.kr/article/market/2026/12/24/0032"},
-    {"title": "[마감시황]코스피, 미·중 무역휴전 연장에 0.44% 상승…코스닥은 하락 - 남도일보", "url": "https://www.namdonews.com/news/articleView.html?idxno=933151"},
-    {"title": "[마감시황] 기관 1.5조 '사자'에 코스피 5,200선 방어…외인 하루 만에 매도 전환, 코스닥은 약세 - 비즈니스코리아", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284673"},
-    {"title": "성탄 이브 코스피, 5300선 문턱서 돌아섰다…5246 마감 - 서울경제", "url": "https://m.sedaily.com/article/20130827"}
+    {"title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"},
+    {"title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"}
   ]
 }
