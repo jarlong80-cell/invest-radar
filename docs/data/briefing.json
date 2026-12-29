@@ -1,41 +1,62 @@
 {
-  "generated_at": "2026-12-29T08:40:00+09:00",
-  "headline": "미 AI칩 수출통제 법 시행 앞두고 반도체 약세, 오늘 배당락·30일 FOMC 의사록",
+  "generated_at": "2026-12-30T08:40:00+09:00",
+  "headline": "S&P 500 눌림목 전환, 美 10년물 5.07%·달러 연중 최고 속 오늘 밤 FOMC 의사록",
   "bullets": [
-    "이번 갱신에서 바뀐 신호는 없어요. 금·삼성전자는 과매도, 비트코인·엔비디아는 하락 추세, S&P 500은 상승 추세, 나스닥 100·KOSPI는 중립으로 분류돼요. 대시보드의 미국 주식 수치는 24일 종가 기준이에요.",
-    "트럼프 대통령은 의회를 통과한 'Export Controls Modernization Act of 2026'(중국 등에 대한 첨단 AI칩 수출 규제 강화)에 서명하지 않겠지만 막지도 않겠다고 밝혀, 서명 없이 법으로 성립하게 됐어요. 중국 보복 우려 속에 28일 미국 증시는 소폭 하락했고 마이크론·SK하이닉스 등 메모리주가 약했어요.",
-    "28일 KOSPI는 2.05% 내린 5,139.09에 마감했어요. 개인이 약 2.1조 원을 순매도했고 외국인·기관은 순매수했어요. 미·중 반도체 갈등 우려, 배당 기준일 매도, 대주주 양도세 회피 매도가 원인으로 꼽혔어요. 원/달러 환율은 1,335.8원(주간 종가)으로 1.7원 올랐어요.",
-    "미국은 28일 쿠바 아바나의 해군 조선소를 정밀 타격했다고 밝혔어요. 미 10년물 국채 금리는 5.04%로 약 20년 만의 높은 수준에서 연말을 맞고 있고, 시장은 12월 인상 이후 추가 인상 가능성을 반영하고 있어요.",
-    "브렌트유는 배럴당 90~91달러대에서 움직였어요. 미국의 이란 직접 협상 제안과 미국 원유 재고 증가는 하락 요인, 호르무즈·오만 인근 유조선 피격과 호르무즈 물동량이 분쟁 전보다 약 30% 적은 상황은 상승 요인이에요."
+    "S&P 500의 신호가 상승 추세에서 눌림목으로 바뀌었어요. 29일 미국 증시는 S&P 500 −0.34%, 나스닥 종합 −0.61%, 다우 −0.05%로 마감했고, 한 집계에 따르면 S&P 500의 50일선이 200일선 아래로 내려가 2025년 4월 이후 첫 '데드크로스'가 나왔어요. 대시보드의 미국 수치는 29일 장중에 갱신된 값이에요.",
+    "미 10년물 국채 금리는 5.07%로 전날 5.04%에서 올랐어요. 7년물 입찰(440억 달러, 4.985%)의 응찰률이 2.30배로 2021년 12월 이후 가장 낮았고, 달러 인덱스는 106.69로 올해 최고치를 기록했어요. 1월 27일 연준 금리 인상 확률은 85%로 반영되고 있어요.",
+    "29일 KOSPI는 배당락일에도 1.93% 오른 5,238.44에 마감했어요. 개인이 약 5,200억 원을 순매수했고 외국인(약 −4,100억~−4,200억 원)·기관은 순매도했어요. 원/달러 환율은 1,330.3원으로 5.5원 내렸어요. 대시보드의 KOSPI·삼성전자 수치는 28일 종가 기준이에요.",
+    "AI칩 수출통제 법 성립을 앞두고 반도체주가 약했어요. 마이크론 −4.5%, 엔비디아 −1.23%, 반도체 ETF(SMH) −1.74%였어요.",
+    "유가는 호르무즈 해협 인근 유조선 피격 소식에 29일 아시아 시간 브렌트유가 배럴당 91달러대로 올랐어요. 이란은 제재 해제와 해상 봉쇄 종료 없이는 협상하지 않겠다는 입장이에요."
   ],
   "assets": {
-    "gold": {"comment": "견조한 달러와 1월 연준 추가 인상 기대 속에 하락해 연간 16% 넘게 내린 상태예요. 200일선 대비 −15%로 역사상 하위 1% 이격인 과매도 구간으로 분류돼요.", "tone": "negative"},
-    "btc": {"comment": "일요일 5만 달러 위에서 월요일 4만 7천 달러대까지 밀렸고, 마운트곡스 관련 지갑에서 약 3.4만 BTC가 이동했지만 매도로 확인되지는 않았어요. 200일선 아래에서 하락 추세 신호가 이어져요.", "tone": "negative"},
-    "spx": {"comment": "쿠바 타격과 AI칩 수출통제 법 성립 우려로 28일 소폭 하락했어요. 200일선을 약간 웃돌며 상승 추세 신호는 유지돼요.", "tone": "neutral"},
-    "ndx": {"comment": "수출통제·중국 보복 우려로 반도체주가 약해 기술주 중심으로 28일 낙폭이 상대적으로 컸어요. 200일선 근처에서 중립 신호예요.", "tone": "negative"},
-    "kospi": {"comment": "28일 2.05% 하락해 5,139.09로 마감했어요. 오늘(29일) 배당락이 예정돼 있으며 이론 배당락 지수 하락폭은 증권사별로 0.86~1.15%로 추정돼요. 신호는 중립이에요.", "tone": "negative"},
-    "nvda": {"comment": "SpaceX의 2027년 약 2,500억 달러 칩 구매 준비 보도가 있었지만, Blackwell 대중 수출을 최소 18개월 막을 수 있는 수출통제 법이 성립하게 돼 부담이에요. 200일선 아래 하락 추세 신호예요.", "tone": "negative"},
-    "samsung": {"comment": "28일 2.72% 내린 178,700원에 마감했어요. 코스피200 배당락 효과의 약 91%가 삼성전자에 집중될 것으로 추정되며, 200일선 대비 −25%로 과매도 구간으로 분류돼요.", "tone": "negative"}
+    "gold": {
+      "comment": "달러 인덱스가 연중 최고인 106.69까지 오르고 금리 인상 기대가 커지며 장중 3,624달러에서 3,550달러대로 밀렸어요. 200일선보다 −17% 아래로 역사상 하위 1% 이격인 과매도 구간으로 분류돼요.",
+      "tone": "negative"
+    },
+    "btc": {
+      "comment": "미국의 쿠바 타격 발표 시점에 47,600달러대까지 밀렸다가 48,000달러대로 회복했어요. 비트코인 현물 ETF는 28일까지 3거래일 연속 순유입(28일 약 1.48억 달러)됐지만 공포·탐욕 지수는 12(극단적 공포)예요. 200일선 아래 하락 추세 신호예요.",
+      "tone": "neutral"
+    },
+    "spx": {
+      "comment": "국채 금리 상승과 AI주 약세로 이틀 연속 내리며 신호가 상승 추세에서 눌림목으로 바뀌었어요. 200일선이 오르는 장기 흐름 속 조정으로 분류되며, 고점(10월 6일) 대비 약 5% 아래예요.",
+      "tone": "negative"
+    },
+    "ndx": {
+      "comment": "알파벳·브로드컴·마이크론 등 기술·반도체주가 약해 나스닥 종합이 0.61% 내렸어요. 200일선 근처에서 중립 신호예요.",
+      "tone": "negative"
+    },
+    "kospi": {
+      "comment": "28일 2.05% 하락 뒤 29일 배당락에도 개인 매수 복귀로 1.93% 반등한 5,238.44로 마감했고, 코스닥은 3.27% 올랐어요. 방산·전력기기 업종이 강했어요. 신호는 중립이에요.",
+      "tone": "positive"
+    },
+    "nvda": {
+      "comment": "Blackwell 대중 판매를 막는 수출통제 법이 1월 1일 시행될 수 있다는 부담 속에 29일 1.23% 내렸어요. 클라우드 업체 대상 칩 임대 계획이 보도됐고, 싱가포르에서는 엔비디아 칩 서버 불법 이전 혐의로 한 업체가 기소됐어요. 200일선 아래 하락 추세 신호예요.",
+      "tone": "negative"
+    },
+    "samsung": {
+      "comment": "29일 배당락일에도 1.34% 오른 181,100원에 마감했지만 외국인은 약 3,665억 원을 순매도했어요. 200일선 대비 −25%로 과매도 구간으로 분류돼요.",
+      "tone": "neutral"
+    }
   },
   "watch": [
-    "29일(화) 국내 증시 배당락일, 30일(수) 연내 마지막 거래일, 31일 휴장 후 1월 4일 10시 개장",
-    "30일(수) 오후 2시(미 동부) 12월 FOMC 의사록 공개 — 1월 추가 인상 단서 여부",
-    "31일(목) 미국 신규 실업수당 청구 건수, 30일 시카고 PMI·EIA 원유 재고",
-    "AI칩 수출통제 법 성립에 따른 중국의 희토류 수출 제한 등 보복 조치 여부, 호르무즈 해협 유조선 피격 추이"
+    "30일(수) 오후 2시(미 동부, 한국 31일 새벽 4시) 12월 FOMC 의사록 공개 — 1월 27일 추가 인상 단서 여부",
+    "30일(수) EIA 주간 원유 재고, 브렌트 2월물 만기",
+    "31일(목) 미국 신규 실업수당 청구 건수(예상 18.5만~19만 건), 1월 5일 ISM 제조업 지수",
+    "AI칩 수출통제 법 시행(1월 1일 예상)과 중국의 대응, 호르무즈 해협 유조선 피격·미-이란 협상 추이"
   ],
   "sources": [
-    {"title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"},
-    {"title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"},
-    {"title": "FOMC minutes and key events to watch in a holiday-shortened week - Yahoo Finance(Investing.com)", "url": "https://finance.yahoo.com/economy/policy/articles/fomc-minutes-key-events-watch-181618372.html"},
-    {"title": "[마감시황] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5,139선 후퇴 - 비즈니스코리아", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789"},
-    {"title": "코스피, 외국인 복귀에도 반도체 부진…2% 내린 5130선 마감 - 글로벌이코노믹", "url": "https://www.g-enews.com/article/Economy/2026/12/202612281548455785923c501012_1"},
-    {"title": "내일 배당락에 코스피 하락? 증권가 \"순환매에 대비할 때\" - 파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612280910590296"},
-    {"title": "코스피 배당락 4년 만에 최대 전망…삼성전자에 코스피200 배당락 충격 91% 집중 - 톱스타뉴스", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311768"},
-    {"title": "Gold Slides To $3,600 As January Fed Hike Bets Extend Losing Streak - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-28-2026/"},
-    {"title": "Bitcoin at $48,293, and its slide began before the Cuba strike - The Company Chronicle", "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"},
-    {"title": "TCB Daily Edition: What Happened in Crypto on December 28, 2026 - The Crypto Basic", "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"},
-    {"title": "Oil Prices Today: Brent $90.67, WTI $81.35 (Dec 28) - The Eastern Herald", "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"},
-    {"title": "Brent crude rises 0.3% to $91.1 as Middle East supply risks persist - HDFC Sky", "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"},
-    {"title": "Nvidia Stock Slips as China Chip Restrictions Weigh on Shares Despite SpaceX Demand - CoinCodex", "url": "https://coincodex.com/article/97478/nvidia-stock-slips-as-china-chip-restrictions-weigh-on-shares-despite-spacex-demand/"}
+    {"title": "S&P 500 and Dow flash their first death crosses since April 2025 as the 10-year yield hits 5.07% - The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-death-cross-sp500-dow-yields-5-07-december-29-2026"},
+    {"title": "Stock Market Today, December 29, 2026: Tech Stocks Drag the Market Lower - StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"},
+    {"title": "Stock Market Today, December 29, 2026: Treasury Yields Rise and Stocks Slip as the Santa Rally Stalls - Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"},
+    {"title": "배당락 딛고 반등…코스피 1.93% 뛴 5238.44 마감 - 디지털타임스", "url": "https://www.dt.co.kr/article/12103020"},
+    {"title": "코스피, 배당락·쿠바 공습 딛고 5230선 안착 … 코스닥 3.27% 급등 - 뉴데일리", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"},
+    {"title": "배당락 넘어 코스피 1.9% 반등…방산·태양광 '환호' [마켓인사이트] - 한국경제TV", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290152"},
+    {"title": "Gold Slips Below $3,600 as US Dollar Hits Fresh 2026 High of 106.69 - FinScans", "url": "https://finscans.com/news/2026/12/29/gold-slips-below-3600-as-us-dollar-hits-fresh-2026-high-of"},
+    {"title": "Silver Climbs 1.3% While Gold Holds $3,600 As A Firm Dollar And 5% Yields Cap The Year-End Bounce - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/"},
+    {"title": "The Crypto Desk — Tuesday, 29 December 2026 - The Crypto Desk", "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"},
+    {"title": "Bitcoin Reaches About $47,650 on Coinbase After Holiday Highs - TokenPost", "url": "https://www.tokenpost.com/news/investing/83351"},
+    {"title": "Oil Prices Today: Brent $91.21, WTI $80.91 (Dec 29) - The Eastern Herald", "url": "https://easternherald.com/market/oil-prices-today-december-29-2026/"},
+    {"title": "Why oil prices are rising despite forecasts of cheaper crude in 2027 - Invezz", "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"},
+    {"title": "What's Going On With NVIDIA Stock Tuesday? - Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64472152/whats-going-on-with-nvidia-stock-tuesday-7"}
   ]
 }
