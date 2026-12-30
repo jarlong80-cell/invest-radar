@@ -1,62 +1,57 @@
 {
-  "generated_at": "2026-12-30T08:40:00+09:00",
-  "headline": "S&P 500 눌림목 전환, 美 10년물 5.07%·달러 연중 최고 속 오늘 밤 FOMC 의사록",
+  "generated_at": "2026-12-31T09:00:00+09:00",
+  "headline": "나스닥100 눌림목 전환, FOMC 의사록 '0.5%p 인상 검토'에 美증시 3일 연속 하락",
   "bullets": [
-    "S&P 500의 신호가 상승 추세에서 눌림목으로 바뀌었어요. 29일 미국 증시는 S&P 500 −0.34%, 나스닥 종합 −0.61%, 다우 −0.05%로 마감했고, 한 집계에 따르면 S&P 500의 50일선이 200일선 아래로 내려가 2025년 4월 이후 첫 '데드크로스'가 나왔어요. 대시보드의 미국 수치는 29일 장중에 갱신된 값이에요.",
-    "미 10년물 국채 금리는 5.07%로 전날 5.04%에서 올랐어요. 7년물 입찰(440억 달러, 4.985%)의 응찰률이 2.30배로 2021년 12월 이후 가장 낮았고, 달러 인덱스는 106.69로 올해 최고치를 기록했어요. 1월 27일 연준 금리 인상 확률은 85%로 반영되고 있어요.",
-    "29일 KOSPI는 배당락일에도 1.93% 오른 5,238.44에 마감했어요. 개인이 약 5,200억 원을 순매수했고 외국인(약 −4,100억~−4,200억 원)·기관은 순매도했어요. 원/달러 환율은 1,330.3원으로 5.5원 내렸어요. 대시보드의 KOSPI·삼성전자 수치는 28일 종가 기준이에요.",
-    "AI칩 수출통제 법 성립을 앞두고 반도체주가 약했어요. 마이크론 −4.5%, 엔비디아 −1.23%, 반도체 ETF(SMH) −1.74%였어요.",
-    "유가는 호르무즈 해협 인근 유조선 피격 소식에 29일 아시아 시간 브렌트유가 배럴당 91달러대로 올랐어요. 이란은 제재 해제와 해상 봉쇄 종료 없이는 협상하지 않겠다는 입장이에요."
+    "나스닥 100의 신호가 중립에서 눌림목으로 바뀌었어요. 30일 미국 증시는 S&P 500 −0.84%, 나스닥 종합 −0.83%, 다우 −0.98%로 사흘 연속 내렸고, S&P 500 종목의 약 86%가 하락했어요. 대시보드의 미국 수치는 30일 장 마감 무렵 갱신된 값이에요.",
+    "이날 공개된 12월 FOMC 의사록에서 일부 위원이 0.25%p 대신 0.5%p 인상도 검토할 만하다고 봤고, 인플레이션이 2%로 수렴하지 않으면 더 큰 인상이 적절할 수 있다고 적혔어요. 1월 26~27일 회의의 0.25%p 인상 확률은 약 85%로 반영돼 있어요.",
+    "미 10년물 국채 금리는 5.07% 안팎에서 보합으로 마감했고, 달러 인덱스는 장중 106.93으로 2025년 3월 이후 최고를 찍었어요. 브렌트유는 2.6% 내린 배럴당 87.03달러에 마감했어요.",
+    "KOSPI는 폐장일인 30일 1.16% 내린 5,177.80으로 마감해 올해 22.9% 상승으로 한 해를 마쳤어요. 개인이 약 1조 1,406억 원 순매수, 외국인(−2,444억 원)·기관(−9,194억 원)은 순매도했고, 원/달러 환율은 2.7원 오른 1,333.0원이었어요. 대시보드의 KOSPI·삼성전자 수치는 29일 종가 기준이에요.",
+    "미국 반도체주 약세가 이어져 엔비디아 −2.5%, 마이크론 −2%였어요. 반대로 AI 활용 해킹 우려 속에 옥타·크라우드스트라이크 등 사이버보안주는 3~5% 올랐어요."
   ],
   "assets": {
     "gold": {
-      "comment": "달러 인덱스가 연중 최고인 106.69까지 오르고 금리 인상 기대가 커지며 장중 3,624달러에서 3,550달러대로 밀렸어요. 200일선보다 −17% 아래로 역사상 하위 1% 이격인 과매도 구간으로 분류돼요.",
+      "comment": "달러 강세와 금리 인상 기대 속에 하루 1.0% 내려 3,528달러대예요. 올해 18% 넘게 하락해 2013년 이후 가장 부진한 해가 될 전망이고, 200일선보다 −17% 아래인 과매도 구간으로 분류돼요.",
       "tone": "negative"
     },
     "btc": {
-      "comment": "미국의 쿠바 타격 발표 시점에 47,600달러대까지 밀렸다가 48,000달러대로 회복했어요. 비트코인 현물 ETF는 28일까지 3거래일 연속 순유입(28일 약 1.48억 달러)됐지만 공포·탐욕 지수는 12(극단적 공포)예요. 200일선 아래 하락 추세 신호예요.",
+      "comment": "국채 금리 상승으로 48,000달러를 다시 시험한 뒤 48,000달러대에 머물렀어요. 현물 ETF는 28일까지 3거래일 연속 순유입(28일 약 1.48억 달러)됐지만 공포·탐욕 지수는 10(극단적 공포)이에요. 200일선 아래 하락 추세 신호예요.",
       "tone": "neutral"
     },
     "spx": {
-      "comment": "국채 금리 상승과 AI주 약세로 이틀 연속 내리며 신호가 상승 추세에서 눌림목으로 바뀌었어요. 200일선이 오르는 장기 흐름 속 조정으로 분류되며, 고점(10월 6일) 대비 약 5% 아래예요.",
+      "comment": "매파적인 FOMC 의사록 공개 전후로 사흘 연속 하락했어요. 올해 상승률은 약 7%이며, 200일선이 오르는 장기 흐름 속 조정인 눌림목 신호가 이어지고 있어요.",
       "tone": "negative"
     },
     "ndx": {
-      "comment": "알파벳·브로드컴·마이크론 등 기술·반도체주가 약해 나스닥 종합이 0.61% 내렸어요. 200일선 근처에서 중립 신호예요.",
+      "comment": "엔비디아·마이크론·메타·알파벳 등 대형 기술주 약세로 하루 0.8% 내리며 신호가 중립에서 눌림목으로 바뀌었어요. 50일선 아래이지만 200일선은 오르는 흐름이에요.",
       "tone": "negative"
     },
     "kospi": {
-      "comment": "28일 2.05% 하락 뒤 29일 배당락에도 개인 매수 복귀로 1.93% 반등한 5,238.44로 마감했고, 코스닥은 3.27% 올랐어요. 방산·전력기기 업종이 강했어요. 신호는 중립이에요.",
-      "tone": "positive"
+      "comment": "대시보드 값은 29일 종가 5,238.44예요. 30일 폐장일에는 미국 반도체주 약세와 외국인·기관 매도로 1.16% 내렸고, 코스닥은 2.27% 올랐어요. 신호는 중립이에요.",
+      "tone": "negative"
     },
     "nvda": {
-      "comment": "Blackwell 대중 판매를 막는 수출통제 법이 1월 1일 시행될 수 있다는 부담 속에 29일 1.23% 내렸어요. 클라우드 업체 대상 칩 임대 계획이 보도됐고, 싱가포르에서는 엔비디아 칩 서버 불법 이전 혐의로 한 업체가 기소됐어요. 200일선 아래 하락 추세 신호예요.",
+      "comment": "30일 2.5% 내려 136달러대로, 10월 사상 최고가 이후 올해 약 27% 하락했어요. 1월 1일에는 AI칩 수출통제 법 시행을 앞두고 있어요. 200일선 아래 하락 추세 신호예요.",
       "tone": "negative"
     },
     "samsung": {
-      "comment": "29일 배당락일에도 1.34% 오른 181,100원에 마감했지만 외국인은 약 3,665억 원을 순매도했어요. 200일선 대비 −25%로 과매도 구간으로 분류돼요.",
-      "tone": "neutral"
+      "comment": "대시보드 값은 29일 종가 181,100원이에요. 30일에는 미국 반도체주 약세 속에 2.76% 내린 176,100원으로 마감했고 SK하이닉스도 2.85% 내렸어요. 200일선보다 −24% 아래인 과매도 구간이에요.",
+      "tone": "negative"
     }
   },
   "watch": [
-    "30일(수) 오후 2시(미 동부, 한국 31일 새벽 4시) 12월 FOMC 의사록 공개 — 1월 27일 추가 인상 단서 여부",
-    "30일(수) EIA 주간 원유 재고, 브렌트 2월물 만기",
-    "31일(목) 미국 신규 실업수당 청구 건수(예상 18.5만~19만 건), 1월 5일 ISM 제조업 지수",
-    "AI칩 수출통제 법 시행(1월 1일 예상)과 중국의 대응, 호르무즈 해협 유조선 피격·미-이란 협상 추이"
+    "12월 31일(목) 미국 주간 신규 실업수당 청구건수 발표, 미국 증시는 정상 개장",
+    "1월 1일(금) 미국 증시 휴장, 같은 날 AI칩 수출통제 법 시행",
+    "1월 4일(월) 한국 증시 2027년 첫 거래일, 1월 14~15일 미국 대형 은행 실적 발표",
+    "1월 26~27일 FOMC: 0.25%p 인상 확률 약 85% 반영, 호르무즈 해협 등 이란 관련 유가 변수"
   ],
   "sources": [
-    {"title": "S&P 500 and Dow flash their first death crosses since April 2025 as the 10-year yield hits 5.07% - The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-death-cross-sp500-dow-yields-5-07-december-29-2026"},
-    {"title": "Stock Market Today, December 29, 2026: Tech Stocks Drag the Market Lower - StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"},
-    {"title": "Stock Market Today, December 29, 2026: Treasury Yields Rise and Stocks Slip as the Santa Rally Stalls - Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"},
-    {"title": "배당락 딛고 반등…코스피 1.93% 뛴 5238.44 마감 - 디지털타임스", "url": "https://www.dt.co.kr/article/12103020"},
-    {"title": "코스피, 배당락·쿠바 공습 딛고 5230선 안착 … 코스닥 3.27% 급등 - 뉴데일리", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"},
-    {"title": "배당락 넘어 코스피 1.9% 반등…방산·태양광 '환호' [마켓인사이트] - 한국경제TV", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290152"},
-    {"title": "Gold Slips Below $3,600 as US Dollar Hits Fresh 2026 High of 106.69 - FinScans", "url": "https://finscans.com/news/2026/12/29/gold-slips-below-3600-as-us-dollar-hits-fresh-2026-high-of"},
-    {"title": "Silver Climbs 1.3% While Gold Holds $3,600 As A Firm Dollar And 5% Yields Cap The Year-End Bounce - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/"},
-    {"title": "The Crypto Desk — Tuesday, 29 December 2026 - The Crypto Desk", "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december"},
-    {"title": "Bitcoin Reaches About $47,650 on Coinbase After Holiday Highs - TokenPost", "url": "https://www.tokenpost.com/news/investing/83351"},
-    {"title": "Oil Prices Today: Brent $91.21, WTI $80.91 (Dec 29) - The Eastern Herald", "url": "https://easternherald.com/market/oil-prices-today-december-29-2026/"},
-    {"title": "Why oil prices are rising despite forecasts of cheaper crude in 2027 - Invezz", "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"},
-    {"title": "What's Going On With NVIDIA Stock Tuesday? - Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64472152/whats-going-on-with-nvidia-stock-tuesday-7"}
+    {"title": "U.S. stocks slide for third straight day - AP/Investment Executive", "url": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"},
+    {"title": "Fed debated a half-point hike, but markets had already priced most of 2027's tightening - CTOL Digital", "url": "https://www.ctol.digital/news/hawkish-fed-minutes-2027-rate-hikes-chip-stocks-dollar-treasury-yields/"},
+    {"title": "Stocks Slide as Fed Minutes Point to More 2027 Rate Hikes, While Cybersecurity Shares Surge - Vista Partners", "url": "https://vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/"},
+    {"title": "올해 9000까지 오르던 코스피, 5177.80에 폐장 - 파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612301554195321"},
+    {"title": "코스피, 2026년 폐장일 5180선 후퇴…원·달러 환율 1333.0원 마감 - 포인트데일리", "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331838"},
+    {"title": "Rising U.S. Treasury Yields Weigh on Risk Appetite, BTC Retests $48,000 - KuCoin", "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"},
+    {"title": "FOMC Minutes Dec 30, US Stocks in the Final Week of 2026 - Gotrade", "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"},
+    {"title": "Brent Crude Starts the Last Week of 2026 Near $91 as Iran Talks Hang Over Supply - FinanceFeeds", "url": "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/"}
   ]
 }
