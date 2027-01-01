@@ -1,60 +1,59 @@
 {
-  "generated_at": "2027-01-01T08:40:00+09:00",
-  "headline": "나스닥100 눌림목 전환, 이란 긴장에 유가 급등·美증시 연말 4일째 하락",
+  "generated_at": "2027-01-02T08:40:00+09:00",
+  "headline": "신호 변화 없음, 유가·금리 부담 속 다음 주 고용지표·CES·코스피 개장 주목",
   "bullets": [
-    "나스닥 100의 신호가 중립에서 눌림목으로 바뀌었어요. 대시보드 기준 하루 −1.6%이고, 200일선은 오르지만 50일선 아래(RSI 48)예요. 31일 미국 증시는 S&P 500 −0.9%, 나스닥 종합 −1.0%, 다우 −0.9%로 마감해 S&P 500은 올해 6.1% 상승으로 2022년 이후 가장 약한 해를 보냈어요. 대시보드의 미국 수치는 31일 장중(한국시간 1일 03:51) 갱신된 값이에요.",
-    "미국 정부가 이란에 대한 추가 군사 공격을 검토한다는 뉴욕타임스 보도와 호르무즈 해협 선박 공격 여파로 브렌트유가 6.9% 오른 배럴당 90.17달러를 기록했어요. 항공주가 크게 내렸어요.",
-    "미 10년물 국채 금리는 전날 5.06%에서 5.21%로, 2년물은 4.83%에서 4.99%로 올랐어요. 12월 FOMC 의사록에서 거의 모든 위원이 2027년 추가 인상이 필요하다고 봤고, 1월 26~27일 회의 인상이 널리 예상되고 있어요.",
-    "트럼프 대통령이 1월 1일부터 정제 구리 수입에 15%(2028년 30%) 관세를 매기기로 하면서 구리 가격이 약 10% 뛰었고 프리포트-맥모란은 12.7% 올랐어요.",
-    "한국 증시는 30일 폐장해 KOSPI가 5,177.80으로 올해 22.9% 상승을 기록했고, 원/달러 환율은 1,333.0원에 마감했어요. 새해 첫 거래일인 1월 4일은 평소보다 1시간 늦은 오전 10시에 개장해요."
+    "이번 갱신에서 신호가 바뀐 종목은 없어요. 미국 증시는 1일 새해 휴장이었고, 대시보드의 미국 수치는 31일 종가 기준이에요. S&P 500·나스닥 100은 눌림목, 비트코인·엔비디아는 하락 추세, 금·삼성전자는 과매도, KOSPI는 중립으로 분류돼요.",
+    "브렌트유(3월물)는 31일 6.01달러(7.1%) 오른 배럴당 90.33달러로 마감해 2026년 한 해 약 48% 올랐어요. 백악관의 이란 추가 공격 검토 보도가 배경이고, 트럼프 대통령은 '임박한 것은 없다'면서도 이란이 '잘못 행동하고 있다'고 말했어요. WTI(2월물)는 80.87달러였어요.",
+    "미 10년물 국채 금리는 5.21%로 2001년 이후 처음 5%를 넘겨 한 해를 마쳤고, 2년물은 4.98%예요. 기준금리는 4.00~4.25%이며, CME FedWatch 기준 1월 26~27일 FOMC에서 0.25%p 인상 확률이 약 87%로 반영돼 있어요.",
+    "원/달러 환율은 31일 1,325.9원으로 7.1원 내렸어요. 캐나다산 자동차·부품 관세를 25%에서 35%로 올리는 포고문이 서명됐고, 한국산 자동차 관세는 15%로 유지돼요.",
+    "한국 증시는 1월 4일 개장식 때문에 평소보다 1시간 늦은 오전 10시에 열리고 15시 30분에 마감해요. 5일부터는 오전 9시 개장으로 돌아가요."
   ],
   "assets": {
     "gold": {
-      "comment": "31일 하루 1.6% 올라 3,590달러대예요. 다만 1월 고점(약 5,595달러) 대비 크게 밀리며 올해 17%가량 떨어져 2013년 이후 가장 부진한 해로 마감했고, 200일선보다 −16% 아래인 과매도 구간으로 분류돼요.",
+      "comment": "휴장 속 얇은 거래에서 1일 현물가가 3,590달러대로 소폭 올랐지만, 2026년 약 17% 내려 2013년 이후 가장 부진한 해로 마감했어요. 200일선보다 −15% 아래인 과매도 구간으로 분류돼요.",
       "tone": "neutral"
     },
     "btc": {
-      "comment": "31일 장중 51,567달러까지 올랐다가 49,000달러대로 돌아왔어요. 올해 40% 넘게 내리며 2년 연속 연간 하락을 기록했고, 200일선 아래 하락 추세 신호가 이어지고 있어요.",
+      "comment": "31일 한때 5만1천달러대까지 올랐다가 1일 다시 5만달러 아래로 내려왔어요. 연준 인상 전망과 국채 금리·유가 상승이 부담으로 꼽히고, 2026년 연간 약 44% 하락했어요. 200일선 아래 하락 추세 신호가 이어져요.",
       "tone": "negative"
     },
     "spx": {
-      "comment": "유가 급등과 금리 상승 속에 연말 마지막 거래일에도 0.9% 내렸고, 이번 주 −2.2%로 한 해를 마쳤어요. 200일선이 오르는 장기 흐름 속 조정인 눌림목 신호예요.",
+      "comment": "31일 0.9% 내려 주간 −2.2%로 한 해를 마쳤고 연간 상승률은 6.1%예요. 유가와 금리 상승이 부담인 가운데 200일선이 오르는 장기 흐름 속 조정인 눌림목 신호예요.",
       "tone": "negative"
     },
     "ndx": {
-      "comment": "애플·마이크로소프트·브로드컴·마이크론 등 대형 기술주가 일제히 내리면서 신호가 중립에서 눌림목으로 바뀌었어요. 50일선 아래이지만 200일선은 오르는 흐름이에요.",
-      "tone": "negative"
+      "comment": "10월 6일 고점 대비 약 12.7% 아래에 있어요. 5일 ISM 제조업·6~9일 CES·8일 고용보고서가 기술주 변수로 꼽히며, 신호는 50일선 아래의 눌림목이에요.",
+      "tone": "neutral"
     },
     "kospi": {
-      "comment": "대시보드 값은 30일 폐장 종가 5,177.80이에요. 31일은 휴장이었고, 새해 첫 거래일 4일은 오전 10시에 개장해요. 신호는 중립이에요.",
+      "comment": "대시보드 값은 30일 폐장 종가 5,177.80이에요. 31일 달러당 원화가 소폭 강세였지만, 반도체 고정가격 하락과 미국의 중국 공장 장비 반입 허가 갱신 여부가 새해 변수로 거론돼요. 신호는 중립이에요.",
       "tone": "neutral"
     },
     "nvda": {
-      "comment": "31일 1.8% 내려 10월 최고가 대비 약 28% 하락한 채 한 해를 마쳤어요. 블랙웰의 중국 판매를 막는 수출통제법이 1월 1일 발효됐고, 5일 CES 행사가 예정돼 있어요. 200일선 아래 하락 추세 신호예요.",
+      "comment": "2026년 약 27% 내리며 하락 추세 신호가 이어지고 있어요. 댄 아이브스는 중국 관련 칩 판매 조사 가능성을 주가의 '먹구름'으로 지목했고, 젠슨 황 CEO는 CES 개막 전날인 5일 기자·애널리스트와 만날 예정이에요.",
       "tone": "negative"
     },
     "samsung": {
-      "comment": "대시보드 값은 30일 종가 176,100원이에요. 시장은 1월에 나올 주주환원 정책에 주목하고 있다는 보도가 이어졌어요. 200일선보다 −26% 아래인 과매도 구간으로 분류돼요.",
+      "comment": "주요 증권사 10곳 중 8곳이 2027년 최선호주로 꼽았어요. 8일 전후 4분기 잠정실적(영업이익 컨센서스 126조~127조원대)이 예상되지만, DDR5·낸드 고정가격 하락과 중국 시안 공장 장비 반입 허가 문제가 변수예요. 200일선보다 −26% 아래 과매도 구간이에요.",
       "tone": "neutral"
     }
   },
   "watch": [
     "1월 4일(월) 한국 증시 새해 첫 거래일, 오전 10시 개장",
-    "1월 5일 미국 12월 ISM 제조업지수·11월 JOLTS, 엔비디아 CES 행사",
-    "1월 8일 미국 12월 고용보고서, 1월 13일 12월 CPI",
-    "미국의 이란 추가 공격 여부와 호르무즈 해협 긴장, 정제 구리 관세 시행 영향"
+    "1월 5일(화) 미국 12월 ISM 제조업 지수·11월 JOLTS, 7일(목) ISM 서비스업 지수",
+    "1월 6~9일 CES 2027(엔비디아는 5일 젠슨 황 CEO의 기자·애널리스트 미팅), 8일 전후 삼성전자 4분기 잠정실적",
+    "1월 8일(금) 미국 12월 고용보고서와 이란 관련 군사 긴장·유가 흐름, 14일 한국은행 금통위"
   ],
   "sources": [
-    {"title": "How major US stock indexes fared Thursday 12/31/2026 - ABC News(AP)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"},
-    {"title": "THE CLOSING BELL: Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - WPTF(AP)", "url": "https://www.wptf.com/2026/12/31/20344/"},
-    {"title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street - The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"},
-    {"title": "Stock market today: Dow, S&P 500, Nasdaq fall as oil jumps in 2026's final trading day - Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"},
-    {"title": "Gold Faces Worst Annual Loss Since 2013, Fell More Than 17% in 2026 - Archyde", "url": "https://www.archyde.com/gold-faces-worst-annual-loss-since-2013-fell-17/"},
-    {"title": "Gold Heads for Its Worst Year Since 2013: What Drove the 2026 Drop - Admirals", "url": "https://admiralmarkets.com/analytics/traders-blog/gold-worst-year-since-2013"},
-    {"title": "Nvidia Stock Today: NVDA Holds Above $142 as Tough New AI Chip Export Law Nears and CES 2027 Approaches - IBTimes", "url": "https://www.ibtimes.com.au/nvidia-shares-china-ai-chip-export-law-1882278"},
-    {"title": "올해 증시 30일 폐장…새해 개장은 1월 4일 10시 - SBS Biz", "url": "https://biz.sbs.co.kr/amp/article/20000353397"},
-    {"title": "코스피, 2026년 폐장일 5180선 후퇴…원·달러 환율 1333.0원 마감 - 포인트데일리", "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331838"},
-    {"title": "\"삼성전자, 지금 안 살 이유 없다\"…내년 1월 주주환원책 주목 - 뉴시스", "url": "https://www.newsis.com/view/NISX20261224_0003923261"},
-    {"title": "U.S. Economic Calendar (week of Jan 4, 2027) - Earnings Whispers", "url": "https://www.earningswhispers.com/economic-calendar/20270104"}
+    {"title": "Brent posts biggest annual gain in five years as Iran looms over 2027 - The National", "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"},
+    {"title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대 변수 - 뉴스클레임", "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690"},
+    {"title": "코스피·코스닥 새해 개장일은 1월 4일…오전 10시 거래 시작 - 싱글리스트", "url": "https://www.slist.kr/news/articleView.html?idxno=793650"},
+    {"title": "Gold Carries $3,590 Into 2027 After Its Worst Year Since 2013 - USAGOLD", "url": "https://www.usagold.com/daily-precious-metals-market-report-january-1-2027/"},
+    {"title": "Bitcoin Falls Back Below $50,000 After Year-End Rally - Particle", "url": "https://particle.news/story/bitcoin-falls-back-below-50000-after-yearend-rally-fueled-by-developer-compromise-and-liquidations"},
+    {"title": "Crypto market January 1: Canada tariffs, fake VPN app - CryptoTicker", "url": "https://cryptoticker.io/en/crypto-market-january-1-2027/"},
+    {"title": "Dan Ives Sees 'Black Cloud' Over Nvidia Stock Ahead of CES 2027 - Yahoo Finance(TipRanks)", "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-black-cloud-153448852.html"},
+    {"title": "NVIDIA Has Lost Nearly 26% This Year - 24/7 Wall St.", "url": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/"},
+    {"title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망 - 한국경제", "url": "https://www.hankyung.com/article/2026123139641"},
+    {"title": "Week Ahead 4-8 January 2027: Will Jobs Jolt Markets? - Admirals", "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"}
   ]
 }
